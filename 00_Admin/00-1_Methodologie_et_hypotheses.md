@@ -1,8 +1,11 @@
 # 00-1 — Méthodologie et hypothèses
 
 Préparé par : Rayan Dahel
+
 Date : 1er octobre 2026
+
 Référence : 00-1
+
 Version : 1.2
 
 ## 1. Objet
