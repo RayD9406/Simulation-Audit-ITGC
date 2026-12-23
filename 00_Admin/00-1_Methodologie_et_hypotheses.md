@@ -6,7 +6,7 @@ Date : 1er octobre 2026
 
 Référence : 00-1
 
-Version : 1.2
+Version : 1.3
 
 ## 1. Objet
 
@@ -79,7 +79,7 @@ Pour les contrôles manuels transactionnels, le tirage est aléatoire simple san
 
 Aucun contrôle automatisé dans le périmètre. A08 est manuel. La séparation des rôles est vérifiée sur le ticket de mise en production (MEP) par le responsable des mises en production, ou par la personne qui réalise la MEP. Le CAB intervient sur l'approbation du changement (A06), pas sur cette vérification.
 
-Chaque papier de travail (C3 à C8) documente la méthode de tirage, la liste des nombres tirés, la liste des éléments sélectionnés et la date du tirage. Si le tirage est fait sous Python, le seed est également indiqué. Sous Excel, la fonction ALEA ne permet pas de fixer une graine : c'est la liste des nombres tirés qui fait foi.
+Chaque papier de travail (C3 à C9) documente la méthode de tirage, la liste des nombres tirés, la liste des éléments sélectionnés et la date du tirage. Si le tirage est fait sous Python, le seed est également indiqué. Sous Excel, la fonction ALEA ne permet pas de fixer une graine : c'est la liste des nombres tirés qui fait foi.
 
 Les tailles sont détaillées dans A4.
 
