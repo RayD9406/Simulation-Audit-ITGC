@@ -6,7 +6,7 @@ Date : 1er octobre 2026
 
 Référence : A1
 
-Version : 1.7
+Version : 1.8
 
 ## 1. Entité
 
@@ -17,6 +17,8 @@ La Banque Léman & Cie SA est une banque privée suisse fictive, établie à Gen
 Le système dans le périmètre est l'application du grand livre, celle qui produit les états financiers. Elle alimente aussi les rapports réglementaires transmis à la FINMA.
 
 Les utilisateurs se connectent au grand livre avec leur compte Active Directory. Les profils sont attribués dans le grand livre par l'administrateur applicatif. Quelques comptes techniques locaux existent en dehors d'Active Directory.
+
+Les mises en production sont enregistrées dans le journal du système de déploiement, indépendant de ServiceNow. Le grand livre conserve l'historique des ajouts, retraits et modifications de droits.
 
 La base de données et les serveurs qui hébergent le grand livre existent, mais ils sont hors périmètre (voir A2, section Exclus).
 
