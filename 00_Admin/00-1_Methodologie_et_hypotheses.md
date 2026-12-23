@@ -1,12 +1,9 @@
 # 00-1 — Méthodologie et hypothèses
 
 Préparé par : Rayan Dahel
-
 Date : 1er octobre 2026
-
 Référence : 00-1
-
-Version : 1.0 (mise à jour en fin de projet)
+Version : 1.1
 
 ## 1. Objet
 
@@ -25,7 +22,7 @@ Les données sont entièrement synthétiques. Elles ont été générées par IA
 Volumes retenus :
 
 - 250 collaborateurs et environ 400 comptes Active Directory au total.
-- Environ 100 comptes du grand livre. C'est la population de test pour les contrôles d'accès au grand livre.
+- Environ 100 comptes du grand livre, dont environ 5 comptes techniques locaux. C'est la population de test pour les contrôles d'accès au grand livre.
 - Environ 25 demandes d'accès sur T3, soit à peu près 7 créations de comptes pour les nouveaux arrivants et 18 ajouts de droits liés aux mutations.
 - Environ 12 mutations et 7 départs sur T3.
 - Environ 40 changements sur le grand livre sur T3.
@@ -43,7 +40,7 @@ DORA (règlement UE 2022/2554) est cité comme point de comparaison sur la rési
 
 ### 4.1 Inclus
 
-Gestion des accès : création (A01), mutation (A02), départ (A03), revue périodique (A04), accès à privilèges (A05).
+Gestion des accès : création (A01), mutation (A02), départ (A03), revue périodique (A04), accès à privilèges (A05), comptes techniques locaux (A05-L).
 
 Gestion des changements : approbation (A06), tests (A07), séparation des tâches en mise en production (A08).
 
