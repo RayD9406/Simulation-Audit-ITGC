@@ -1,6 +1,6 @@
 # 00-1 — Méthodologie et hypothèses
 
-Préparé par : RD
+Préparé par : Rayan Dahel
 
 Date : 1er octobre 2026
 
