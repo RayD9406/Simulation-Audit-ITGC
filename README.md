@@ -1,2 +1,71 @@
-# Simulation Audit ITGC
+# Audit ITGC — Banque Léman & Cie SA (fictive)
 
+Simulation d'un audit ITGC complet sur l'application du grand livre d'une banque privée suisse fictive. Travail réalisé seul, de la planification jusqu'au rapport final et au suivi des actions correctives.
+
+Ce dépôt est en cours de construction. Les documents sont ajoutés au fur et à mesure, un commit par document.
+
+Pour commencer : `00_Admin/00-1_Methodologie_et_hypotheses.md`.
+
+## Contexte
+
+Je viens du pricing et je me reconvertis vers l'audit IT. J'ai les certifications (COBIT 2019 Foundation, ISO/IEC 27001 Foundation, examen CISA réussi) mais pas encore d'expérience professionnelle en audit IT. Ce projet me sert à montrer que je sais appliquer la méthode d'audit de bout en bout, comme sur une vraie mission.
+
+La banque auditée est fictive. Les données sont générées par IA et le corrigé est scellé avant les tests. Tout est documenté dans le dépôt.
+
+## Périmètre
+
+- Application du grand livre, celle qui produit les états financiers.
+- Période : T3 2026 (juillet à septembre).
+- Deux domaines ITGC : gestion des accès et gestion des changements.
+- Huit contrôles : création, mutation, départ, revue périodique, accès à privilèges, approbation des changements, tests des changements, séparation des tâches en mise en production.
+- Référentiels : FINMA (circulaire 2023/1), COBIT 2019, ISO/IEC 27001:2022. DORA est cité comme point de comparaison.
+
+Le détail des critères de test est dans A1. La RCM est dans A3. Le programme et l'échantillonnage sont dans A4.
+
+## Structure du dépôt
+
+- `00_Admin` : méthodologie, déclaration IA, journal IA.
+- `A_Planification` : contexte, plan de mission, RCM, programme.
+- `B_Preuves` : demandes, registre, dictionnaire, spécification, données.
+- `C_Tests` : walkthroughs, IPE, tests par contrôle.
+- `D_Constats` : exceptions, constats, plan d'actions, suivi.
+- `E_Rapport` : rapport, synthèse, validation.
+- `Z_Corrige_scelle` : corrigé, ajouté en fin de mission.
+
+Dans un cabinet, ce dossier serait tenu dans un logiciel d'audit. La structure en reprend la logique.
+
+## Scellement du corrigé
+
+Le corrigé est généré à partir de la même spécification que les données. Il reste hors du dépôt pendant les tests. Son empreinte SHA-256 est publiée ci-dessous avant le début des tests.
+
+Empreinte SHA-256 du corrigé : [à insérer après génération]
+
+Le corrigé est ouvert à la fin, pour la comparaison dans E3. Il est ensuite ajouté dans `Z_Corrige_scelle/`.
+
+## Utilisation de l'IA
+
+L'IA génère les données et le corrigé dans une conversation séparée, qui n'est plus utilisée ensuite. Elle sert aussi à relire les documents. Elle n'intervient pas sur les tests ni sur la qualification des constats.
+
+Le détail est dans `00_Admin/00-2_Declaration_IA.md`. Le journal des usages est dans `00_Admin/00-3_Journal_IA.xlsx` (complété en fin de projet).
+
+## Limites
+
+- Données fictives.
+- Pas d'entretiens réels.
+- Période de trois mois, alors qu'un audit réel couvre l'année complète.
+- Un seul auditeur, pas de revue par les pairs.
+
+## État d'avancement
+
+- [x] 00_Admin — méthodologie
+- [x] README provisoire
+- [ ] A_Planification (en cours)
+- [ ] B_Preuves
+- [ ] C_Tests
+- [ ] D_Constats
+- [ ] E_Rapport
+- [ ] Z_Corrige_scelle
+
+## Contact
+
+R.D — https://www.linkedin.com/in/rayandahel/
