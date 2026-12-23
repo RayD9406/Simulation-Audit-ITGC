@@ -1,12 +1,12 @@
 # A1 — Contexte
 
-Préparé par : R.D
+Préparé par : Rayan Dahel
 
 Date : 1er octobre 2026
 
 Référence : A1
 
-Version : 1.6
+Version : 1.7
 
 ## 1. Entité
 
@@ -67,7 +67,7 @@ Politiques internes utilisées comme critères de test : sécurité de l'informa
 | Revue périodique des accès (A04) | Revue trimestrielle par le propriétaire applicatif. La liste des comptes est extraite du grand livre par l'administrateur applicatif, inclut les comptes techniques locaux, et est signée par le propriétaire applicatif. Preuve conservée : l'extraction signée. Les écarts sont corrigés sous 30 jours. La revue testée est celle du T2 2026, réalisée en juillet 2026. |
 | Accès à privilèges (A05) | Identification des comptes à privilèges sur le grand livre, justification documentée, approbation, revue trimestrielle spécifique par le propriétaire applicatif, limitation au strict nécessaire. La revue spécifique testée est celle du T2 2026, réalisée en juillet 2026, comme pour A04. |
 | Comptes techniques locaux | Chaque compte local a un responsable nommé. Il est inclus dans la revue trimestrielle des accès (A04) et dans la revue spécifique des comptes à privilèges (A05) lorsqu'il dispose de privilèges. Son mot de passe est changé au moins tous les 180 jours. |
-| Approbation des changements (A06) | Passage en CAB et approbation avant mise en production. Pour les changements urgents, approbation par le responsable des changements ou le DSI, régularisée au CAB suivant, et au plus tard sous 5 jours ouvrés. La trace figure dans le ticket. |
+| Approbation des changements (A06) | Passage en CAB et approbation avant mise en production. Le CAB vérifie la preuve de recette (UAT) avant d'approuver. Pour les changements urgents, approbation par le responsable des changements ou le DSI, régularisée au CAB suivant, et au plus tard sous 5 jours ouvrés ; la preuve de recette est vérifiée lors de la régularisation. La trace figure dans le ticket. |
 | Tests des changements (A07) | Recette (UAT) dans un environnement non-production avant mise en production, validée par un utilisateur métier. Résultats documentés et validés. |
 | Séparation des tâches en mise en production (A08) | Le développeur ne met pas en production. Le testeur est distinct du développeur. L'approbateur est distinct du réalisateur de la mise en production. La vérification de la séparation des rôles est faite sur le ticket de mise en production (MEP) par le responsable des mises en production, ou par la personne qui réalise la MEP. Le CAB intervient sur l'approbation du changement (A06), pas sur cette vérification. |
 
