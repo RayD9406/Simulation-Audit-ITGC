@@ -3,7 +3,7 @@
 Préparé par : Rayan Dahel
 Date : 1er octobre 2026
 Référence : 00-1
-Version : 1.1
+Version : 1.2
 
 ## 1. Objet
 
@@ -40,7 +40,7 @@ DORA (règlement UE 2022/2554) est cité comme point de comparaison sur la rési
 
 ### 4.1 Inclus
 
-Gestion des accès : création (A01), mutation (A02), départ (A03), revue périodique (A04), accès à privilèges (A05), comptes techniques locaux (A05-L).
+Gestion des accès : création (A01), mutation (A02), départ (A03), revue périodique (A04), accès à privilèges (A05), y compris les comptes techniques locaux (testés dans A04 et A05).
 
 Gestion des changements : approbation (A06), tests (A07), séparation des tâches en mise en production (A08).
 
@@ -74,7 +74,7 @@ Les étapes 5.2 n'existent pas dans un audit réel. Elles sont isolées ici pour
 
 Pour les contrôles manuels transactionnels, le tirage est aléatoire simple sans remise. Pour les contrôles périodiques, la totalité des occurrences sur T3 est testée.
 
-Aucun contrôle automatisé dans le périmètre. A08 est manuel. La séparation des rôles est vérifiée sur le ticket de mise en production par le responsable des mises en production, ou par la personne qui réalise la MEP. Le CAB intervient sur l'approbation du changement (A06), pas sur cette vérification.
+Aucun contrôle automatisé dans le périmètre. A08 est manuel. La séparation des rôles est vérifiée sur le ticket de mise en production (MEP) par le responsable des mises en production, ou par la personne qui réalise la MEP. Le CAB intervient sur l'approbation du changement (A06), pas sur cette vérification.
 
 Chaque papier de travail (C3 à C8) documente la méthode de tirage, la liste des nombres tirés, la liste des éléments sélectionnés et la date du tirage. Si le tirage est fait sous Python, le seed est également indiqué. Sous Excel, la fonction ALEA ne permet pas de fixer une graine : c'est la liste des nombres tirés qui fait foi.
 
