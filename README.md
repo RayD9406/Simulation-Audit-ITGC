@@ -66,6 +66,10 @@ Le détail est dans `00_Admin/00-2_Declaration_IA.md`. Le journal des usages est
 - [ ] E_Rapport
 - [ ] Z_Corrige_scelle
 
+## Contexte Luxembourg
+
+Dans une banque luxembourgeoise, les mêmes contrôles seraient évalués au regard des exigences de la CSSF et de DORA.
+
 ## Contact
 
 Rayan Dahel — https://www.linkedin.com/in/rayandahel/
