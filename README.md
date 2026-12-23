@@ -68,4 +68,4 @@ Le détail est dans `00_Admin/00-2_Declaration_IA.md`. Le journal des usages est
 
 ## Contact
 
-R.D — https://www.linkedin.com/in/rayandahel/
+Rayan Dahel — https://www.linkedin.com/in/rayandahel/
