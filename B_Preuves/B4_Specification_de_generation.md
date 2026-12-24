@@ -6,11 +6,11 @@ Date : 4 octobre 2026
 
 Référence : B4
 
-Version : 1.5
+Version : 1.6
 
 ## 1. Objet
 
-Ce document est le cahier des charges pour la génération des données synthétiques (`B5_Donnees/`), des documents DOC-05 à DOC-07, et du corrigé (`Z_Corrige_scelle/Corrige.xlsx`).
+Ce document est le cahier des charges pour la génération des données synthétiques (`B5_Donnees/`), des documents DOC-01 à DOC-07, et du corrigé (`Z_Corrige_scelle/Corrige.xlsx`).
 
 C'est le document de référence de la simulation. Il décrit ce que les données doivent contenir, ce que le fonctionnement normal implique, quels types d'anomalies sont injectés, quels faux positifs et défauts de qualité sont prévus.
 
@@ -465,7 +465,7 @@ Le générateur tire au sort le nombre de cas par type dans une fourchette.
 
 ## 9. Documents à produire
 
-Outre les CSV B5-01 à B5-13, le générateur produit :
+Outre les fichiers B5, le générateur produit :
 
 ### 9.1 PDF
 
@@ -502,6 +502,18 @@ Liste des preuves à générer dans `_vague2/` :
 - **Preuves de rotation des mots de passe** (B5-03 détail) : un document par compte `Technique local` (~5 comptes). Contient date du dernier changement de mot de passe. Les comptes reliés à AD ne sont pas concernés (SSO).
 
 Le dossier `_vague2/` est généré en même temps que les CSV. Son empreinte SHA-256 est publiée dans le README avant son ouverture à B2.
+
+### 9.4 DOC-01 à DOC-04 (PDF)
+
+- **Format** : PDF.
+- **Volume** : 4 documents.
+- **Contenu** : chaque document reprend fidèlement les règles de A1 Contexte, section 4, rédigées comme une vraie procédure interne (objet, champ d'application, rôles, règles, version). Aucune règle ne doit être contredite, aucune règle ne doit être omise. Ces documents sont le référentiel écrit des critères de test.
+  - `DOC-01` : Politique de sécurité de l'information.
+  - `DOC-02` : Procédure de gestion des accès (création, mutation, départ, revue périodique, accès à privilèges).
+  - `DOC-03` : Procédure de gestion des changements (CAB, tests, mise en production, changements urgents).
+  - `DOC-04` : Procédure de séparation des tâches (dev / test / mise en production / approbation).
+- **Version et date d'approbation** : antérieure au 1er juillet 2026 (par exemple : version 3.2, approuvée le 15 mars 2026). Le générateur choisit une date cohérente, identique ou légèrement différente pour chaque document.
+- **Emplacement** : `B5_Donnees/`.
 
 ## 10. Format du corrigé
 
