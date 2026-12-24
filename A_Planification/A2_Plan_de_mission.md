@@ -1,6 +1,6 @@
 # A2 — Plan de mission
 
-Préparé par : R.D
+Préparé par : Rayan Dahel
 
 Date : 1er octobre 2026
 
