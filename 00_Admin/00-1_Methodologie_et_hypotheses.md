@@ -6,7 +6,7 @@ Date : 1er octobre 2026
 
 Référence : 00-1
 
-Version : 1.6
+Version : 1.8
 
 ## 1. Objet
 
@@ -85,11 +85,13 @@ Les tailles sont détaillées dans A4.
 
 ## 7. Scellement du corrigé et des artefacts de génération
 
-Le corrigé (`Z_Corrige_scelle/Corrige.xlsx`) est généré à partir de la même spécification que les données. Il reste hors du dépôt Git pendant toute la durée des tests. Son empreinte SHA-256 est publiée dans le README avant le début des tests.
+Le corrigé (`Z_Corrige_scelle/Corrige.xlsx`) est produit par le programme de génération, à partir des anomalies qu'il injecte. Il reste hors du dépôt Git pendant toute la durée des tests. Son empreinte SHA-256 est publiée dans le README juste après la génération.
 
 Le programme de génération (`generate.py`), qui contient la logique des anomalies, est conservé hors dépôt. Son empreinte SHA-256 est publiée dans le README en même temps que celle du corrigé. Le programme n'est ouvert qu'à la fin, en même temps que le corrigé.
 
-Le dossier des preuves de vague 2 (`_vague2/`), qui contient les tickets, e-mails, preuves de recette et justifications pour toute la population, est conservé hors dépôt. Son empreinte SHA-256 est publiée dans le README avant son ouverture. Il est ouvert à l'étape de réception (B2), après le tirage des échantillons, et seules les preuves des éléments sélectionnés sont utilisées et documentées dans B2.
+Le dossier des preuves de vague 2 (`_vague2/`), qui contient les tickets, e-mails, preuves de recette et justifications pour toute la population, est conservé hors dépôt. Son empreinte SHA-256 est publiée dans le README en même temps que les deux autres, juste après la génération. Il est ouvert à l'étape de réception (B2), après le tirage des échantillons, et seules les preuves des éléments sélectionnés sont utilisées et documentées dans B2.
+
+Les trois empreintes sont publiées ensemble, avant toute ouverture, y compris celle des données de `B5_Donnees/`.
 
 Aucun autre document ne reprend ces trois empreintes. Elles figurent uniquement dans le README.
 
@@ -115,7 +117,7 @@ Pour les tests de contrôles, une seule exception sur l'échantillon suffit à c
 - Pas d'entretiens réels.
 - Période de 3 mois. Un audit ITGC réel couvre normalement l'année complète. Ici, les tests se limitent à un seul cycle de revue trimestrielle des accès.
 - Un seul auditeur, donc pas de revue par les pairs.
-- IA utilisée pour l'écriture du programme de génération des données et pour la relecture (voir 00-2 et 00-3).
+- IA utilisée pour l'écriture du programme de génération des données, le cadrage du projet, des conseils de méthode, la relecture des documents et la conversion de fichiers en PDF (voir 00-2 et 00-3).
 
 ## 10. Renvois
 
