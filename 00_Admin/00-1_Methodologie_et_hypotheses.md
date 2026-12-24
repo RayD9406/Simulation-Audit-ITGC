@@ -6,7 +6,7 @@ Date : 1er octobre 2026
 
 Référence : 00-1
 
-Version : 1.3
+Version : 1.6
 
 ## 1. Objet
 
@@ -20,13 +20,13 @@ Période auditée : du 1er juillet au 30 septembre 2026 (T3 2026).
 
 Système dans le périmètre : l'application du grand livre, celle qui produit les états financiers.
 
-Les données sont entièrement synthétiques. Elles ont été générées par IA à partir de la spécification B4. Aucune donnée réelle n'est utilisée.
+Les données sont générées par un programme Python (`generate.py`), écrit avec l'aide de l'IA à partir de la spécification B4. Aucune donnée réelle n'est utilisée.
 
 Volumes retenus :
 
 - 250 collaborateurs et environ 400 comptes Active Directory au total.
-- Environ 100 comptes du grand livre, dont environ 5 comptes techniques locaux. C'est la population de test pour les contrôles d'accès au grand livre.
-- Environ 25 demandes d'accès sur T3, soit à peu près 7 créations de comptes pour les nouveaux arrivants et 18 ajouts de droits liés aux mutations.
+- Environ 100 comptes du grand livre : environ 85 comptes `Utilisateur (relié à AD)`, environ 10 comptes `Compte de service (relié à AD)`, environ 5 comptes `Technique local`. C'est la population de test pour les contrôles d'accès au grand livre.
+- Environ 19 attributions de droits sur T3 : 7 créations de comptes pour les nouveaux arrivants et 12 changements de profil liés aux mutations.
 - Environ 12 mutations et 7 départs sur T3.
 - Environ 40 changements sur le grand livre sur T3.
 - Environ 6 comptes à privilèges sur le grand livre. Ce chiffre est distinct des quelque 25 comptes à privilèges Active Directory.
@@ -67,8 +67,8 @@ Couches base de données, système d'exploitation et réseau. Gestion des opéra
 ### 5.2 Étapes propres à la simulation
 
 1. Spécification des données (B4).
-2. Génération des données par IA à partir de la spécification.
-3. Scellement du corrigé et publication du SHA-256 dans le README.
+2. Génération des données par un programme Python (`generate.py`), écrit avec l'aide de l'IA à partir de la spécification.
+3. Scellement du corrigé, du programme de génération et du dossier `_vague2/`, et publication des empreintes dans le README.
 4. Comparaison des résultats au corrigé (E3), en fin de mission.
 
 Les étapes 5.2 n'existent pas dans un audit réel. Elles sont isolées ici pour que le lecteur distingue ce qui relève de la méthode d'audit et ce qui relève de l'exercice de simulation.
@@ -83,11 +83,15 @@ Chaque papier de travail (C3 à C9) documente la méthode de tirage, la liste de
 
 Les tailles sont détaillées dans A4.
 
-## 7. Scellement du corrigé
+## 7. Scellement du corrigé et des artefacts de génération
 
-Le corrigé (`Z_Corrige_scelle/Corrige.xlsx`) est généré à partir de la même spécification que les données. Il reste hors du dépôt Git pendant toute la durée des tests.
+Le corrigé (`Z_Corrige_scelle/Corrige.xlsx`) est généré à partir de la même spécification que les données. Il reste hors du dépôt Git pendant toute la durée des tests. Son empreinte SHA-256 est publiée dans le README avant le début des tests.
 
-Son empreinte SHA-256 est publiée dans le README avant le début des tests. Aucun autre document ne la reprend.
+Le programme de génération (`generate.py`), qui contient la logique des anomalies, est conservé hors dépôt. Son empreinte SHA-256 est publiée dans le README en même temps que celle du corrigé. Le programme n'est ouvert qu'à la fin, en même temps que le corrigé.
+
+Le dossier des preuves de vague 2 (`_vague2/`), qui contient les tickets, e-mails, preuves de recette et justifications pour toute la population, est conservé hors dépôt. Son empreinte SHA-256 est publiée dans le README avant son ouverture. Il est ouvert à l'étape de réception (B2), après le tirage des échantillons, et seules les preuves des éléments sélectionnés sont utilisées et documentées dans B2.
+
+Aucun autre document ne reprend ces trois empreintes. Elles figurent uniquement dans le README.
 
 Le corrigé n'est ouvert qu'à la fin, pour la comparaison dans E3. Il est ensuite ajouté dans `Z_Corrige_scelle/` pour la traçabilité finale du dossier.
 
@@ -111,7 +115,7 @@ Pour les tests de contrôles, une seule exception sur l'échantillon suffit à c
 - Pas d'entretiens réels.
 - Période de 3 mois. Un audit ITGC réel couvre normalement l'année complète. Ici, les tests se limitent à un seul cycle de revue trimestrielle des accès.
 - Un seul auditeur, donc pas de revue par les pairs.
-- IA utilisée pour la génération des données et la relecture (voir 00-2 et 00-3).
+- IA utilisée pour l'écriture du programme de génération des données et pour la relecture (voir 00-2 et 00-3).
 
 ## 10. Renvois
 
