@@ -8,7 +8,7 @@ Pour commencer : `00_Admin/00-1_Methodologie_et_hypotheses.md`.
 
 ## Contexte
 
-Je viens du pricing et je me reconvertis vers l'audit IT. J'ai les certifications (COBIT 2019 Foundation, ISO/IEC 27001 Foundation, examen CISA réussi) mais pas encore d'expérience professionnelle en audit IT. Ce projet me sert à montrer que je sais appliquer la méthode d'audit de bout en bout, comme sur une vraie mission.
+Je viens du pricing et je me reconvertis vers l'audit IT. J'ai les certifications COBIT 2019 Foundation et ISO/IEC 27001 Foundation, et j'ai réussi l'examen CISA, mais je n'ai pas encore d'expérience professionnelle en audit IT. Ce projet me sert à montrer que je sais appliquer la méthode d'audit de bout en bout, comme sur une vraie mission.
 
 La banque auditée est fictive. Les données sont générées par un programme Python écrit avec l'aide de l'IA, et le corrigé est scellé avant les tests. Tout est documenté dans le dépôt.
 
@@ -46,7 +46,7 @@ Trois éléments sont scellés dès la génération. Chacun a son empreinte SHA-
 | `generate.py` | à publier juste après la génération | à l'étape E3 |
 | `_vague2/` (archive) | à publier juste après la génération | à l'étape B2, après le tirage des échantillons |
 
-Les trois empreintes sont publiées en même temps, juste après la génération et avant que quoi que ce soit soit ouvert, y compris les données de `B5_Donnees/`. Cette publication simultanée garantit qu'aucune modification ni relance de la génération n'a eu lieu après consultation des données.
+Les trois empreintes sont publiées en même temps, juste après la génération et avant que quoi que ce soit soit ouvert, y compris les données de `B5_Donnees/`. Cette publication permet de vérifier que ces trois éléments n'ont pas été modifiés depuis.
 
 Le dossier `_vague2/` est ouvert à l'étape B2, après le tirage des échantillons : seules les preuves des éléments sélectionnés sont utilisées et documentées dans B2. Le corrigé et le programme `generate.py` restent fermés jusqu'à l'étape E3, où le corrigé est comparé aux résultats de l'auditeur.
 
@@ -57,9 +57,9 @@ Commande de vérification :
 
 ## Utilisation de l'IA
 
-Les données sont générées par un programme Python (`generate.py`), écrit avec l'aide de l'IA à partir de la spécification B4. La génération se fait dans une conversation séparée, qui n'est plus utilisée ensuite. L'IA sert aussi au cadrage du projet, à des conseils de méthode, à la relecture des documents et à la conversion de fichiers en PDF. Elle n'intervient pas sur les tests ni sur la qualification des constats.
+Les données sont générées par un programme Python (`generate.py`), écrit avec l'aide de l'IA à partir de la spécification B4. La génération se fait dans une conversation séparée, qui n'est plus utilisée ensuite. L'IA sert aussi au cadrage du projet, à des conseils de méthode, à la relecture des documents et à la conversion de fichiers en PDF. Les tests, les conclusions et la qualification des constats sont réalisés par moi ; l'IA intervient seulement en relecture.
 
-Le détail est dans `00_Admin/00-2_Declaration_IA.md`. Le journal des usages est dans `00_Admin/00-3_Journal_IA.xlsx` (complété en fin de projet).
+Le détail est dans `00_Admin/00-2_Declaration_IA.md` (à venir). Le journal des usages est dans `00_Admin/00-3_Journal_IA.xlsx` (complété en fin de projet).
 
 ## Limites
 
