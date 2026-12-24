@@ -6,7 +6,7 @@ Date : 1er octobre 2026
 
 Référence : A1
 
-Version : 1.8
+Version : 1.10
 
 ## 1. Entité
 
@@ -31,8 +31,8 @@ La base de données et les serveurs qui hébergent le grand livre existent, mais
 | Développement des changements | Éditeur du logiciel pour le code, équipe IT Applications pour le paramétrage interne |
 | Mise en production | IT Operations, sous la responsabilité du responsable des mises en production |
 | Validation de la recette (UAT) | Utilisateur métier, désigné par le responsable de la comptabilité |
-| Approbation des changements | CAB, ou responsable des changements / DSI pour les changements urgents |
-| Notification des départs | RH, par e-mail au support IT pour chaque départ ; la liste mensuelle sert au rapprochement |
+| Approbation des changements | DSI ou responsable des changements (les autres membres du CAB assistent à la revue sans signer) |
+| Notification des départs | RH, par e-mail au support IT pour chaque départ ; le support IT ouvre un ticket de départ dans ServiceNow ; la liste mensuelle sert au rapprochement |
 
 ### 2.2 Environnements
 
@@ -41,8 +41,8 @@ Les environnements de développement, de recette et de production sont séparés
 ### 2.3 Populations de référence
 
 - 250 collaborateurs, environ 400 comptes Active Directory au total.
-- Environ 100 comptes du grand livre, dont environ 5 comptes techniques locaux. C'est la population de test pour les contrôles d'accès au grand livre.
-- Environ 25 demandes d'accès sur T3, soit à peu près 7 créations de comptes pour les nouveaux arrivants et 18 ajouts de droits liés aux mutations.
+- Environ 100 comptes du grand livre : environ 85 comptes `Utilisateur (relié à AD)`, environ 10 comptes `Compte de service (relié à AD)`, environ 5 comptes `Technique local`. C'est la population de test pour les contrôles d'accès au grand livre.
+- Environ 19 attributions de droits sur T3 : 7 créations de comptes pour les nouveaux arrivants et 12 changements de profil liés aux mutations.
 - Environ 12 mutations et 7 départs sur T3.
 - Environ 40 changements sur le grand livre sur T3.
 - Environ 6 comptes à privilèges sur le grand livre. Ce chiffre est distinct des quelque 25 comptes à privilèges Active Directory.
@@ -61,15 +61,17 @@ Politiques internes utilisées comme critères de test : sécurité de l'informa
 
 ## 4. Règles internes (critères de test)
 
+Précision préalable : les délais exprimés en jours ouvrés s'entendent du lundi au vendredi, hors jours fériés genevois (1er août, Jeûne genevois le jeudi qui suit le premier dimanche de septembre). La date de sortie d'un collaborateur est son dernier jour travaillé ; une connexion au grand livre ce jour-là n'est pas une anomalie.
+
 | Règle | Critère |
 |---|---|
 | Création d'accès (A01) | Ticket ServiceNow, approbation du manager et du propriétaire applicatif avant attribution au grand livre. Cette règle s'applique aussi à tout ajout de droits sur un compte existant, y compris lors d'une mutation. |
 | Mutation (A02) | Ticket, approbation du manager. Les droits existants sont revus et les droits non nécessaires au nouveau rôle sont retirés dans un délai de 5 jours ouvrés après la date de mutation. Le ticket porte la trace de l'approbation et du retrait. |
-| Départ (A03) | Les RH envoient un e-mail au support IT pour chaque départ. La liste mensuelle des RH sert de rapprochement. Les accès sont désactivés sous 1 jour ouvré après la date de sortie. La désactivation du compte Active Directory coupe l'accès au grand livre. |
+| Départ (A03) | Les RH envoient un e-mail au support IT pour chaque départ. Le support IT ouvre un ticket ServiceNow de type Départ. La liste mensuelle des RH sert de rapprochement. Les accès sont désactivés sous 1 jour ouvré après la date de sortie. La désactivation du compte Active Directory coupe l'accès au grand livre. |
 | Revue périodique des accès (A04) | Revue trimestrielle par le propriétaire applicatif. La liste des comptes est extraite du grand livre par l'administrateur applicatif, inclut les comptes techniques locaux, et est signée par le propriétaire applicatif. Preuve conservée : l'extraction signée. Les écarts sont corrigés sous 30 jours. La revue testée est celle du T2 2026, réalisée en juillet 2026. |
 | Accès à privilèges (A05) | Identification des comptes à privilèges sur le grand livre, justification documentée, approbation, revue trimestrielle spécifique par le propriétaire applicatif, limitation au strict nécessaire. La revue spécifique testée est celle du T2 2026, réalisée en juillet 2026, comme pour A04. |
-| Comptes techniques locaux | Chaque compte local a un responsable nommé. Il est inclus dans la revue trimestrielle des accès (A04) et dans la revue spécifique des comptes à privilèges (A05) lorsqu'il dispose de privilèges. Son mot de passe est changé au moins tous les 180 jours. |
-| Approbation des changements (A06) | Passage en CAB et approbation avant mise en production. Le CAB vérifie la preuve de recette (UAT) avant d'approuver. Pour les changements urgents, approbation par le responsable des changements ou le DSI, régularisée au CAB suivant, et au plus tard sous 5 jours ouvrés ; la preuve de recette est vérifiée lors de la régularisation. La trace figure dans le ticket. |
+| Comptes techniques locaux | Chaque compte local a un responsable nommé. Il est inclus dans la revue trimestrielle des accès (A04) et dans la revue spécifique des comptes à privilèges (A05) lorsqu'il dispose de privilèges. Son mot de passe est changé au moins tous les 180 jours. La règle des 180 jours ne s'applique qu'aux comptes techniques locaux : les comptes reliés à AD s'authentifient par SSO, leur mot de passe est géré dans Active Directory. |
+| Approbation des changements (A06) | Passage en CAB et approbation avant mise en production. L'approbation est donnée par le DSI ou le responsable des changements ; les autres membres du CAB assistent à la revue sans signer. Le CAB vérifie la preuve de recette (UAT) avant d'approuver. Pour les changements urgents, approbation par le DSI ou le responsable des changements, régularisée au CAB suivant, et au plus tard sous 5 jours ouvrés ; la preuve de recette est vérifiée lors de la régularisation. La trace figure dans le ticket. |
 | Tests des changements (A07) | Recette (UAT) dans un environnement non-production avant mise en production, validée par un utilisateur métier. Résultats documentés et validés. |
 | Séparation des tâches en mise en production (A08) | Le développeur ne met pas en production. Le testeur est distinct du développeur. L'approbateur est distinct du réalisateur de la mise en production. La vérification de la séparation des rôles est faite sur le ticket de mise en production (MEP) par le responsable des mises en production, ou par la personne qui réalise la MEP. Le CAB intervient sur l'approbation du changement (A06), pas sur cette vérification. |
 
