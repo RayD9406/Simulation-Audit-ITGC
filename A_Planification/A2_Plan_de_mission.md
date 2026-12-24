@@ -6,7 +6,7 @@ Date : 1er octobre 2026
 
 Référence : A2
 
-Version : 1.3
+Version : 1.4
 
 ## 1. Objectifs
 
@@ -63,8 +63,10 @@ Chaque contrôle fait l'objet d'un walkthrough, d'une validation des IPE, puis d
 | Étape | Date |
 |---|---|
 | Lancement de la mission | 1er octobre 2026 |
-| Envoi des demandes de preuves (B1) | 2 octobre 2026 |
-| Date limite de réponse aux demandes | 9 octobre 2026 |
+| Envoi des demandes de preuves (B1), vague 1 | 2 octobre 2026 |
+| Date limite de réponse aux demandes, vague 1 | 9 octobre 2026 |
+| Envoi des demandes de preuves (B1), vague 2 (échantillons) | 16 octobre 2026 |
+| Date limite de réponse aux demandes, vague 2 | 23 octobre 2026 |
 | Travail sur le terrain | octobre et novembre 2026 |
 | Réunion de clôture et remise du rapport | décembre 2026 |
 | Suivi des actions | T1 2027 |
@@ -108,5 +110,5 @@ Les hypothèses de volumes, la méthode et les limites de la mission sont décri
 
 | Rôle | Nom | Date | Signature |
 |---|---|---|---|
-| Auditeur | R.D | 1er octobre 2026 | |
+| Auditeur | Rayan Dahel | 1er octobre 2026 | |
 | Revue | Non applicable, auditeur seul (voir 00-1 Méthodologie et hypothèses, limites) | | |
