@@ -88,4 +88,4 @@ Dans une banque luxembourgeoise, les mêmes contrôles seraient évalués au reg
 
 ## Contact
 
-R.D — [lien LinkedIn à ajouter]
+Rayan Dahel — https://www.linkedin.com/in/rayandahel/
