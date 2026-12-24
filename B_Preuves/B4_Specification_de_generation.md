@@ -6,11 +6,11 @@ Date : 4 octobre 2026
 
 Référence : B4
 
-Version : 1.5
+Version : 1.7
 
 ## 1. Objet
 
-Ce document est le cahier des charges pour la génération des données synthétiques (`B5_Donnees/`), des documents DOC-05 à DOC-07, et du corrigé (`Z_Corrige_scelle/Corrige.xlsx`).
+Ce document est le cahier des charges pour la génération des données synthétiques (`B5_Donnees/`), des documents DOC-01 à DOC-07, et du corrigé (`Z_Corrige_scelle/Corrige.xlsx`).
 
 C'est le document de référence de la simulation. Il décrit ce que les données doivent contenir, ce que le fonctionnement normal implique, quels types d'anomalies sont injectés, quels faux positifs et défauts de qualité sont prévus.
 
@@ -257,8 +257,8 @@ Pour chaque fichier, les champs et leurs formats sont décrits dans `B3_Dictionn
 
 - **Format** : PDF, 1 page par changement.
 - **Volume** : ~40 pages (une par changement de B5-07, qu'il soit dans l'échantillon ou non).
-- **Contenu par page** : entête ServiceNow (Change_ID, titre, type, dates), workflow d'approbation (nom de l'approbateur, date), pièces jointes (preuve de recette si présente), mention de la vérification SoD.
-- **Emplacement** : le PDF B5-09 est généré dans le périmètre scellé `_vague2/` (couvert par l'empreinte SHA-256 du dossier, publiée dans le README avant ouverture). Il n'est pas dans `B5_Donnees/` avant E3. À l'étape B2, seules les pages correspondant aux changements de l'échantillon A06 sont extraites et documentées comme reçues.
+- **Contenu par page** : entête ServiceNow (Change_ID, titre, type, dates), workflow d'approbation (nom de l'approbateur, date), pièces jointes (preuve de recette si présente), mention de la vérification de la preuve de recette par le CAB.
+- **Emplacement** : le PDF B5-09 est généré dans le périmètre scellé `_vague2/` (couvert par l'empreinte SHA-256 du dossier, publiée dans le README avant ouverture). Le PDF complet n'est pas dans le dépôt. À l'étape B2, seules les pages des changements de l'échantillon A06 sont extraites, placées dans `B_Preuves/B5_Donnees/Vague_2/` et documentées comme reçues.
 
 ### 4.10 B5-10 — Compte rendu de la revue trimestrielle des accès T2 2026
 
@@ -405,7 +405,7 @@ Cette gravité est indicative. À l'étape D, l'auditeur peut la réviser après
 | AN-A08-01 | Développeur identique au réalisateur de la mise en production (`Developpeur` = `Realisateur_mep`, ou `Developpeur` = `Lanceur_ID` dans B5-11) | A08-a | 0 à 2 | Élevée |
 | AN-A08-02 | Testeur identique au développeur (`Testeur` = `Developpeur`). Implique AN-A07-03 (voir interactions). | A08-b | 0 à 1 | Élevée |
 | AN-A08-03 | Approbateur identique au réalisateur de la mise en production (`Approbateur_CAB` = `Realisateur_mep`). Implique que le réalisateur n'est pas un membre d'IT Operations (voir interactions). Le champ `Lanceur_ID` de B5-11 porte la même personne que `Realisateur_mep` pour ce changement, pour ne pas contredire le ticket. | A08-c | 0 à 1 | Élevée |
-| AN-A08-04 | Vérification de la séparation des rôles non tracée sur le ticket de mise en production (page B5-09 du changement sans mention de vérification SoD) | A08-d | 0 à 1 | Faible |
+| AN-A08-04 | Vérification de la séparation des rôles non tracée sur le ticket de mise en production (ticket de MEP détaillé, dans `_vague2/`, sans mention de la vérification par le responsable des mises en production ou le réalisateur) | A08-d | 0 à 1 | Faible |
 
 ### 6.9 Interactions obligatoires entre anomalies
 
@@ -465,7 +465,7 @@ Le générateur tire au sort le nombre de cas par type dans une fourchette.
 
 ## 9. Documents à produire
 
-Outre les CSV B5-01 à B5-13, le générateur produit :
+Outre les fichiers B5, le générateur produit :
 
 ### 9.1 PDF
 
@@ -484,24 +484,36 @@ Le PDF B5-09 n'est pas dans `B5_Donnees/`. Il est généré dans le périmètre 
 
 Le générateur produit les preuves détaillées pour **tous** les éléments de toutes les populations concernées, pas seulement ceux de l'échantillon. Ces preuves sont stockées dans un dossier séparé (`_vague2/`).
 
-**Ouverture du dossier** : le dossier `_vague2/` est ouvert à l'étape de réception (B2), après le tirage des échantillons. Seules les preuves des éléments sélectionnés sont utilisées et enregistrées dans B2. Le reste du dossier n'est pas dans le dépôt.
+**Ouverture du dossier** : le dossier `_vague2/` est ouvert à l'étape de réception (B2), après le tirage des échantillons. Seules les preuves des éléments sélectionnés sont copiées dans `B_Preuves/B5_Donnees/Vague_2/` et enregistrées dans B2. Le reste du dossier n'est pas dans le dépôt.
 
 **Scellement** : pour pouvoir prouver que le dossier n'a pas été modifié avant son ouverture, une empreinte SHA-256 du dossier (ou de l'archive qui le contient) est calculée avant son ouverture et publiée dans le README, en même temps que le hash du corrigé et celui du programme de génération.
 
 Liste des preuves à générer dans `_vague2/` :
 
-- **B5-09_Tickets_approbation_CAB.pdf** : **~40 pages** (une par changement de B5-07, qu'il soit dans l'échantillon ou non). Un ticket par changement, avec entête ServiceNow, workflow d'approbation, pièce jointe de recette, mention de la vérification SoD. Couvre A06-d et A08-d pour toute la population. À B2, seules les pages des changements de l'échantillon A06 sont extraites.
+- **B5-09_Tickets_approbation_CAB.pdf** : ~40 pages (une par changement de B5-07, qu'il soit dans l'échantillon ou non). Un ticket par changement, avec entête ServiceNow, workflow d'approbation, pièce jointe de recette, mention de la vérification de la preuve de recette par le CAB. Couvre A06-d pour toute la population. À B2, seules les pages des changements de l'échantillon A06 sont extraites.
 - **Tickets d'accès détaillés** (B5-06 détail) : un PDF ou une capture par ticket ServiceNow (~26 tickets). Contient workflow d'approbation complet, dates et pièces jointes.
 - **E-mails RH des départs** (B5-01 détail) : un e-mail par **départ notifié** (~7 si aucune anomalie AN-A03-01, sinon ~6). Contient expéditeur RH, destinataire support IT, date et heure d'envoi, collaborateur concerné, date de sortie. Un départ non notifié (AN-A03-01) n'a pas d'e-mail correspondant.
 - **Extraits AD des départs** (B5-02 détail) : un extrait par **départ** (~7, un par collaborateur sorti, qu'il soit notifié ou non). Contient `sAMAccountName`, `userAccountControl`, `Date_desactivation`. En cas d'AN-A03-01 ou AN-A03-02, l'extrait montre un compte encore actif (`userAccountControl` = 512, `Date_desactivation` vide).
 - **Logs de connexion au grand livre des départs** (B5-03 détail) : un extrait par compte GL concerné (~5 départs avec compte GL). Contient `Date_derniere_connexion` et éventuelles connexions post-départ.
 - **Tickets de changement détaillés** (B5-07 détail) : un PDF ou une capture par changement (~40 changements). Contient description, type, dates, rôles (développeur, testeur, réalisateur, approbateur).
 - **Preuves de recette UAT** (B5-07 détail) : un document par changement (~40 changements). Contient document de test, résultat, validateur, environnement de test.
-- **Tickets de mise en production détaillés** (B5-07 détail) : un PDF ou une capture par changement (~40 changements). Contient rôles et trace de vérification SoD.
+- **Tickets de mise en production détaillés** (B5-07 détail) : un PDF ou une capture par changement (~40 changements). Contient rôles et trace de vérification SoD (attribut A08-d).
 - **Justifications et approbations des comptes à privilèges** (B5-05 détail) : un document par compte à privilèges (~6 comptes). Contient justification écrite, approbation, preuve de revue spécifique du T2.
 - **Preuves de rotation des mots de passe** (B5-03 détail) : un document par compte `Technique local` (~5 comptes). Contient date du dernier changement de mot de passe. Les comptes reliés à AD ne sont pas concernés (SSO).
 
 Le dossier `_vague2/` est généré en même temps que les CSV. Son empreinte SHA-256 est publiée dans le README avant son ouverture à B2.
+
+### 9.4 DOC-01 à DOC-04 (PDF)
+
+- **Format** : PDF.
+- **Volume** : 4 documents.
+- **Contenu** : chaque document reprend fidèlement les règles de A1 Contexte, section 4, rédigées comme une vraie procédure interne (objet, champ d'application, rôles, règles, version). Aucune règle ne doit être contredite, aucune règle ne doit être omise. Ces documents sont le référentiel écrit des critères de test.
+  - `DOC-01` : Politique de sécurité de l'information.
+  - `DOC-02` : Procédure de gestion des accès (création, mutation, départ, revue périodique, accès à privilèges).
+  - `DOC-03` : Procédure de gestion des changements (CAB, tests, mise en production, changements urgents).
+  - `DOC-04` : Procédure de séparation des tâches (dev / test / mise en production / approbation).
+- **Version et date d'approbation** : antérieure au 1er juillet 2026 (par exemple : version 3.2, approuvée le 15 mars 2026). Le générateur choisit une date cohérente, identique ou légèrement différente pour chaque document.
+- **Emplacement** : `B5_Donnees/`.
 
 ## 10. Format du corrigé
 
