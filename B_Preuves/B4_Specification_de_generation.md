@@ -6,7 +6,7 @@ Date : 4 octobre 2026
 
 Référence : B4
 
-Version : 1.7
+Version : 1.9
 
 ## 1. Objet
 
@@ -185,6 +185,7 @@ Pour chaque fichier, les champs et leurs formats sont décrits dans `B3_Dictionn
 - **`Date_desactivation`** (champ reconstitué, équivalent de l'événement 4725) : cohérente avec la date de sortie RH à ± 1 jour ouvré pour les départs normaux. Vide si AN-A03-01 ou AN-A03-02.
 - **`lastLogonTimestamp`** : toujours antérieure ou égale à `Date_desactivation` pour un compte désactivé. Pour un compte actif, entre le 15/09/2026 et le 30/09/2026 (précision ~14 jours).
 - **`whenCreated`** : antérieure ou égale à la date d'entrée RH pour les comptes créés sur T3. Pour les comptes historiques, date antérieure à 2026.
+- **`employeeID`** : vide pour les comptes de service, comme `Nom`, `Prenom` et `Email`. Les comptes historiques désactivés avant T3 portent un matricule absent de B5-01 (collaborateurs partis avant la période).
 
 ### 4.3 B5-03 — Comptes du grand livre
 
@@ -198,11 +199,11 @@ Pour chaque fichier, les champs et leurs formats sont décrits dans `B3_Dictionn
   - Pour un compte de type `Utilisateur (relié à AD)` : `sAMAccountName` correspond à un compte AD de B5-02, `Matricule` correspond à `employeeID` de B5-02, `Date_creation` correspond à `whenCreated` de B5-02.
   - Pour un compte de type `Compte de service (relié à AD)` : `sAMAccountName` correspond à un compte AD de B5-02, `Matricule` est vide, `Date_creation` correspond à `whenCreated` de B5-02.
   - Pour un compte de type `Technique local` : `sAMAccountName` vide, `Matricule` vide, `Date_creation` libre.
-- **Cohérence avec B5-05** : les ~6 comptes à privilèges de B5-05 correspondent à des comptes de B5-03 dont le `Profil` est `PROF-04`, `PROF-05`, `PROF-08` ou `PROF-10`.
-- **`Date_derniere_connexion`** : pour un compte actif, entre le 01/09/2026 et le 30/09/2026. Pour un compte désactivé, antérieure ou égale à `Date_desactivation`. Sauf anomalie A03-d (connexion post-départ).
+- **Cohérence avec B5-05** : les ~6 comptes à privilèges de B5-05 correspondent à des comptes de B5-03 dont le `Profil` est `PROF-04`, `PROF-05`, `PROF-08` ou `PROF-10`. Réciproquement, tout compte de B5-03 ayant l'un de ces profils figure dans B5-05. Aucune création ni mutation de T3 n'attribue un profil à privilèges.
+- **`Date_derniere_connexion`** : pour un compte actif, entre le 01/09/2026 et le 30/09/2026. Pour un compte désactivé, antérieure ou égale à `Date_desactivation`. Sauf anomalie A03-d (connexion post-départ). Pour un collaborateur sorti dont le compte est resté actif (AN-A03-01 ou AN-A03-02), cette date et `lastLogonTimestamp` (B5-02) sont antérieures ou égales à `Date_sortie`, sauf AN-A03-04 pour la connexion au grand livre.
 - **`Date_dernier_changement_mot_de_passe`** : renseigné **uniquement pour les comptes `Technique local`** (les comptes reliés à AD s'authentifient par SSO, leur mot de passe est géré dans Active Directory). Pour les comptes `Technique local`, la date est entre le **2026-04-03** (limite des 180 jours avant le 30/09/2026) et le 30/09/2026, afin que la grande majorité respecte la règle « moins de 180 jours ». Pour les comptes `Utilisateur (relié à AD)` et `Compte de service (relié à AD)`, le champ est vide.
 - **Dates de création** : réparties de 2010 à 2026, cohérentes avec l'ancienneté des comptes. Aucune logique séquentielle visible.
-- **Dates de désactivation** : vides pour les comptes actifs, renseignées pour les comptes désactivés. Seuls les ~5 départs de T3 avec un compte du grand livre génèrent une désactivation dans B5-03 (les ~2 départs sans compte GL n'apparaissent pas dans B5-03). Sauf AN-A03-01 ou AN-A03-02.
+- **Dates de désactivation** : vides pour les comptes actifs, renseignées pour les comptes désactivés. Seuls les ~5 départs de T3 avec un compte du grand livre génèrent une désactivation dans B5-03 (les ~2 départs sans compte GL n'apparaissent pas dans B5-03). Sauf AN-A03-01 ou AN-A03-02. S'y ajoutent les comptes à retirer identifiés par la revue du T2 (voir 4.10).
 - **Snapshot au 30/06/2026** (population utilisée pour la revue A04) : comptes dont `Date_creation ≤ 2026-06-30` et (`Date_desactivation` vide ou > 2026-06-30). Pour les comptes mutés pendant T3, le profil affiché au 30/06/2026 est **l'ancien profil** (avant la mutation) — cette précision sert à la cohérence de B5-10 (A04).
 
 ### 4.4 B5-04 — Profils du grand livre
@@ -223,7 +224,7 @@ Pour chaque fichier, les champs et leurs formats sont décrits dans `B3_Dictionn
 
 - **Volume** : 26 tickets (7 créations, 12 mutations, 7 départs), **sauf anomalie AN-A03-01** (départ non notifié → 25 tickets, 6 départs). AN-A02-01 ne change pas le volume : le ticket de mutation existe dans B5-06, mais aucun mouvement de droits correspondant dans B5-12.
 - **Circuit des départs** : les RH envoient un e-mail au support IT, qui ouvre un ticket ServiceNow de type `Départ`. Dans les données, seule la trace du ticket est conservée dans B5-06 ; les e-mails RH sont conservés comme preuves de vague 2 (voir section 9.3). Un départ sans ticket est une anomalie (AN-A03-01), ce qui signifie que soit l'e-mail n'a pas été envoyé, soit le support n'a pas créé le ticket — indistinguable dans les données.
-- **Cohérence** : chaque ticket est rattaché à un `Beneficiaire_Matricule` de B5-01. Pour une création, le compte n'existe pas encore avant le ticket et correspond à un nouveau compte de B5-03. Pour une mutation, `Compte_ID_concerne` existe dans B5-03. Pour un départ, `Compte_ID_concerne` existe dans B5-03 et sera désactivé après le ticket, sauf AN-A03-01 ou AN-A03-02.
+- **Cohérence** : chaque ticket est rattaché à un `Beneficiaire_Matricule` de B5-01. Pour une création, le compte n'existe pas encore avant le ticket et correspond à un nouveau compte de B5-03. Pour une mutation, `Compte_ID_concerne` existe dans B5-03. Pour un départ, `Compte_ID_concerne` existe dans B5-03 et sera désactivé après le ticket, sauf AN-A03-01 ou AN-A03-02. Pour les ~2 départs sans compte du grand livre, `Compte_ID_concerne` est vide.
 - **`Profil_demande`** : pour une création, profil initial demandé. Pour une mutation, nouveau profil demandé (l'ancien profil est dans B5-12).
 - **Dates cohérentes** : `Date_demande` < `Date_approbation_manager` < `Date_approbation_proprietaire` < `Date_creation_compte_ou_attribution` pour la majorité des tickets. Sauf anomalie A01-d (approbation postérieure) ou AN-A02-01 (attribution non exécutée).
 - **`Statut`** : `Fermé` pour tous les tickets finalisés.
@@ -236,7 +237,7 @@ Pour chaque fichier, les champs et leurs formats sont décrits dans `B3_Dictionn
 - **`Developpeur`** : soit un matricule interne (`EMP-#####`), soit un identifiant éditeur (`EDITEUR-01` ou `EDITEUR-02`). Environ 60 % éditeur, 40 % interne.
 - **`Testeur`** : c'est le **validateur de la recette**, un utilisateur métier de la comptabilité (matricule EMP-##### de B5-01, département Finance ou Comptabilité). C'est ce champ qui porte l'attribut A07-c (validation par un utilisateur métier). B3 Dictionnaire des données précise ce sens du champ.
 - **`Approbateur_CAB`** : matricule d'un « Approbateur » de DOC-05 (`EMP-00002` DSI ou `EMP-00003` Responsable des changements). Un simple « Membre CAB » ne suffit pas pour A06-c.
-- **`Realisateur_mep`** : matricule d'un membre de l'IT Operations (`EMP-#####`), **sauf pour AN-A08-03** où le réalisateur est `EMP-00002` ou `EMP-00003` (Approbateur du CAB). Dans ce cas, la règle de génération « réalisateur ∈ IT Operations » n'est pas respectée ; c'est intentionnel et déclaré. Le champ `Lanceur_ID` de B5-11 porte la même personne que `Realisateur_mep` pour ce changement, pour ne pas contredire le ticket.
+- **`Realisateur_mep`** : matricule d'un membre de l'IT Operations (`EMP-#####`), **sauf pour AN-A08-01 et AN-A08-03** où le réalisateur n'est pas un membre d'IT Operations (voir section 6.9 pour les deux cas). Dans ces cas, la règle de génération « réalisateur ∈ IT Operations » n'est pas respectée ; c'est intentionnel et déclaré. Le champ `Lanceur_ID` de B5-11 porte la même personne que `Realisateur_mep` pour ces changements, pour ne pas contredire le ticket.
 - **`Environnement`** : `PROD` pour toutes les mises en production.
 - **`Environnement_test`** : `RECETTE` ou `PREPROD` (jamais `PROD`, sauf anomalie A07-b).
 - **Dates pour les changements normaux** : `Date_demande` < `Date_approbation_CAB` < `Date_mep`. Le champ `Date_regularisation_CAB` reste vide.
@@ -244,8 +245,8 @@ Pour chaque fichier, les champs et leurs formats sont décrits dans `B3_Dictionn
   - `Date_approbation_CAB` porte l'**approbation d'urgence avant la mise en production** (par le DSI ou le Responsable des changements). Elle est antérieure à `Date_mep`. C'est ce champ qui porte l'attribut A06-b pour les urgents.
   - `Date_regularisation_CAB` porte la **régularisation au CAB suivant**, postérieure à la mise en production et au plus tard 5 jours ouvrés après. C'est ce champ qui porte l'attribut A06-e pour les urgents.
   - Les deux champs sont obligatoires pour un urgent normal. Une régularisation manquante ou tardive = anomalie AN-A06-05.
-- **`Date_test_UAT`** < `Date_mep` pour la majorité. Sauf anomalie A07-d.
-- **`Resultat_test`** : `OK` pour la majorité, `KO` possible pour quelques cas.
+- **`Date_test_UAT`** : pour un changement normal, postérieure à `Date_demande` et antérieure à `Date_approbation_CAB`, car le CAB vérifie la preuve de recette avant d'approuver. Pour un changement urgent, antérieure à `Date_mep`. Sauf anomalie A07-d.
+- **`Resultat_test`** : `OK` pour tous les changements, sauf AN-A07-01. La valeur `KO` n'est pas utilisée.
 
 ### 4.8 B5-08 — Registre des revues des accès
 
@@ -270,12 +271,13 @@ Pour chaque fichier, les champs et leurs formats sont décrits dans `B3_Dictionn
   - Liste des écarts (dont le nombre exact est celui de `B5-08.Nb_ecarts`) et des corrections (dates).
   - Signature et date.
 - **Cohérence** : la liste d'extraction correspond aux comptes de B5-03 qui existaient au 30/06/2026. Le contenu du PDF peut contenir ou non les comptes techniques locaux selon l'anomalie A04-b éventuelle.
+- **Corrections** : le nombre de comptes marqués « à retirer » est égal à `Nb_ecarts`. Chacun est désactivé dans B5-03 à la date de correction, sans ligne dans B5-12. Ces comptes ne sont pas à privilèges et leurs titulaires ne sont ni mutés ni sortis pendant T3. En cas d'AN-A04-04, la désactivation est absente ou tardive.
 
 ### 4.11 B5-11 — Journal des mises en production
 
 - **Volume** : ~40 lignes (aligné sur B5-07).
 - **Cohérence avec B5-07** : chaque `Change_ID` de B5-11 doit exister dans B5-07 (sauf cas A06-a, où un déploiement dans B5-11 n'a pas de `Change_ID` correspondant). `Date_heure` ≈ `Date_mep` de B5-07 à quelques minutes près.
-- **`Lanceur_ID`** : matricule IT Operations (parfois identique à `Responsable_MEP`).
+- **`Lanceur_ID`** : matricule IT Operations (parfois identique à `Responsable_MEP`). Sauf AN-A08-01 et AN-A08-03, où il porte la même personne que `Realisateur_mep` (voir section 6.9).
 - **`Responsable_MEP`** : matricule `EMP-00167` ou autre IT Operations.
 - **`Statut`** : `Succès` pour la majorité, `Échec` possible pour 1 cas (non traité comme anomalie, simple incident technique).
 
@@ -335,7 +337,7 @@ Cette gravité est indicative. À l'étape D, l'auditeur peut la réviser après
 
 | Code | Anomalie | Attribut A4 | Fourchette | Gravité |
 |---|---|---|---|---|
-| AN-A01-01 | Droit ajouté sans ticket ServiceNow (mouvement dans B5-12 avec `Ticket_ID` vide) | A01-a | 0 à 1 | Moyenne |
+| AN-A01-01 | Droit ajouté sans ticket ServiceNow : l'une des 7 créations n'a pas de ticket dans B5-06 (un ticket de moins), et son mouvement dans B5-12 a un `Ticket_ID` vide | A01-a | 0 à 1 | Moyenne |
 | AN-A01-02 | Approbation du manager manquante (`Date_approbation_manager` vide) | A01-b | 0 à 2 | Moyenne |
 | AN-A01-03 | Approbation du propriétaire applicatif manquante (`Date_approbation_proprietaire` vide) | A01-c | 0 à 2 | Moyenne |
 | AN-A01-04 | Approbation postérieure à l'attribution (`Date_approbation_proprietaire` ou `Date_approbation_manager` > `Date_creation_compte_ou_attribution`, avec au moins une minute d'écart pour éviter DQ-07) | A01-d | 0 à 2 | Moyenne |
@@ -345,7 +347,7 @@ Cette gravité est indicative. À l'étape D, l'auditeur peut la réviser après
 
 | Code | Anomalie | Attribut A4 | Fourchette | Gravité |
 |---|---|---|---|---|
-| AN-A02-01 | Profil non changé après la mutation : le compte affiche encore l'ancien profil dans B5-03, sans mouvement dans B5-12 pour cette mutation. Le ticket de mutation existe dans B5-06 (statut `Fermé`), mais son champ `Date_creation_compte_ou_attribution` est **vide** (aucune attribution n'a eu lieu). Conséquence sur les volumes : la population effective d'A01 passe de 19 à 18 attributions, et B5-12 compte 29 lignes au lieu de 31. | A02-a | 0 à 1 | Élevée |
+| AN-A02-01 | Profil non changé après la mutation : le compte affiche encore l'ancien profil dans B5-03, sans mouvement dans B5-12 pour cette mutation. Le ticket de mutation existe dans B5-06 (statut `Fermé`), mais son champ `Date_creation_compte_ou_attribution` est **vide**, comme `Profil_attribue` (aucune attribution n'a eu lieu). Conséquence sur les volumes : la population effective d'A01 passe de 19 à 18 attributions, et B5-12 compte 29 lignes au lieu de 31. | A02-a, A02-b, A02-c | 0 à 1 | Élevée |
 | AN-A02-02 | Retrait effectué après le délai de 5 jours ouvrés (`Date_heure` de la ligne `Retrait` > `Date_mutation` + 5 jours ouvrés) | A02-b | 0 à 2 | Moyenne |
 | AN-A02-03 | Trace du retrait absente dans le ticket (ligne `Retrait` dans B5-12 avec `Ticket_ID` vide) | A02-c | 0 à 1 | Faible |
 
@@ -354,7 +356,7 @@ Cette gravité est indicative. À l'étape D, l'auditeur peut la réviser après
 | Code | Anomalie | Attribut A4 | Fourchette | Gravité |
 |---|---|---|---|---|
 | AN-A03-01 | Départ non notifié à l'IT : collaborateur avec `Statut` = `Sorti` dans B5-01 mais aucun ticket de type `Départ` dans B5-06. Le compte AD reste actif au 30/09 (`userAccountControl` = 512, `Date_desactivation` vide). Cette anomalie couvre A03-a, A03-b, A03-c (désactivation jamais faite, donc tardive) et A03-e (départ dans la liste RH, pas de ticket). | A03-a, A03-b, A03-c, A03-e | 0 à 1 | Élevée |
-| AN-A03-02 | Compte AD non désactivé après un départ notifié (`userAccountControl` = 512, `Date_desactivation` vide au 30/09 pour un collaborateur `Statut` = `Sorti`, alors que le ticket de départ existe dans B5-06). À appliquer à un autre départ que celui de AN-A03-01, si les deux sont injectés. | A03-b | 0 à 1 | Élevée |
+| AN-A03-02 | Compte AD non désactivé après un départ notifié (`userAccountControl` = 512, `Date_desactivation` vide au 30/09 pour un collaborateur `Statut` = `Sorti`, alors que le ticket de départ existe dans B5-06). À appliquer à un autre départ que celui de AN-A03-01, si les deux sont injectés. | A03-b, A03-c | 0 à 1 | Élevée |
 | AN-A03-03 | Désactivation tardive (`Date_desactivation` dans B5-02 > `Date_sortie` dans B5-01 + 1 jour ouvré, compte désactivé mais en retard). | A03-c | 0 à 2 | Moyenne |
 | AN-A03-04 | Connexion au grand livre après la date de sortie (`Date_derniere_connexion` dans B5-03 > `Date_sortie` de B5-01, comparaison sur la **date seule** — voir note ci-dessous). Concerne les ~5 départs avec compte du grand livre. | A03-d | 0 à 1 | Élevée |
 
@@ -365,7 +367,7 @@ Cette gravité est indicative. À l'étape D, l'auditeur peut la réviser après
 | Code | Anomalie | Attribut A4 | Fourchette | Gravité |
 |---|---|---|---|---|
 | AN-A04-01 | Extraction incomplète dans B5-10 (le PDF ne contient pas tous les comptes de B5-03 existant au 30/06/2026) | A04-a | 0 à 1 | Moyenne |
-| AN-A04-02 | Comptes techniques locaux absents de la revue (les ~5 comptes locaux ne figurent pas dans B5-10) | A04-b | 0 à 1 | Moyenne |
+| AN-A04-02 | Comptes techniques locaux absents de la revue (les ~5 comptes locaux ne figurent pas dans B5-10) | A04-a, A04-b | 0 à 1 | Moyenne |
 | AN-A04-03 | Revue non signée ou non datée par le propriétaire applicatif (champ absent du PDF B5-10, ou signature manquante) | A04-c | 0 à 1 | Faible |
 | AN-A04-04 | Écart non corrigé sous 30 jours (`Date_correction` vide pour un écart de B5-08, ou > `Date_revue` + 30 jours) | A04-d | 0 à 1 | Moyenne |
 
@@ -417,6 +419,12 @@ Certaines anomalies entraînent mécaniquement une autre anomalie, ou une violat
 | AN-A08-03 | (règle de génération 4.7) | Approbateur = réalisateur : l'approbateur est EMP-00002 (DSI) ou EMP-00003 (Responsable des changements), qui ne sont pas dans IT Operations. La règle de génération « Réalisateur_mep ∈ IT Operations » n'est pas respectée pour ce changement. C'est intentionnel. L'auto-vérification ignore cette contrainte pour ce cas. |
 | AN-A03-01 | AN-A03-02, AN-A03-03 (même départ) | Départ non notifié : le compte AD reste actif au 30/09. Cela viole A03-b (non désactivé) et A03-c (désactivation tardive, car jamais effectuée). Une seule anomalie AN-A03-01 couvre A03-a, A03-b, A03-c et A03-e pour ce départ. Les anomalies AN-A03-02 et AN-A03-03, si elles sont aussi injectées, portent sur **d'autres** départs. |
 | AN-A02-01 | (impact volume) | Profil non changé : le ticket de mutation existe dans B5-06 mais son `Date_creation_compte_ou_attribution` est vide. Aucun mouvement dans B5-12 pour cette mutation. La population effective d'A01 passe de 19 à 18, B5-12 compte 29 lignes au lieu de 31. Le corrigé documente cet impact. |
+| AN-A08-01 | (règle de génération 4.7) | Développeur = réalisateur : un développeur interne d'IT Applications réalise la mise en production. La règle « Réalisateur_mep ∈ IT Operations » n'est pas respectée pour ce changement. C'est intentionnel. `Lanceur_ID` porte la même personne. L'auto-vérification ignore cette contrainte pour ce cas. |
+| AN-A07-01 | AN-A06-04 | Recette absente : aucune preuve dans `_vague2/` ni en pièce jointe de B5-09. A06-d n'est pas respecté non plus. Le corrigé liste les deux anomalies pour le même changement. |
+| AN-A07-04 (changement normal) | AN-A06-04 | Recette postérieure à la mise en production : le CAB a approuvé sans preuve de recette. Le corrigé liste les deux anomalies pour le même changement. |
+| AN-A05-03 | (cohérence B5-03) | Le champ `Responsable` de B5-03 est vide pour ce compte, comme `Responsable_nomme` dans B5-05. |
+
+Règle générale : si une anomalie rend d'autres attributs du même contrôle non respectés ou non testables pour le même élément, une seule anomalie est comptée, avec tous les attributs touchés. Si elle touche un autre contrôle, le corrigé liste aussi l'anomalie impliquée, qui s'ajoute à la fourchette de la section 6. L'auto-vérification applique cette règle.
 
 ### 6.10 Anomalies qui interagissent (facultatif)
 
@@ -565,7 +573,7 @@ Le générateur doit respecter les règles suivantes :
 - **Aucune logique visible dans les identifiants**. Pas de plage réservée aux anomalies, pas de séquence chronologique stricte. Les identifiants sont tirés au hasard dans la plage.
 - **Les anomalies ne doivent pas être regroupées**. Elles doivent être réparties dans la population selon un tirage aléatoire.
 - **Les dates doivent être cohérentes**. Pas de date de désactivation antérieure à la date de création, pas de recette avant la demande de changement, pas de départ avant l'entrée.
-- **Les clés doivent être respectées**. Un `Compte_ID` de B5-05 existe dans B5-03. Un `Matricule` de B5-02 existe dans B5-01. Un `Change_ID` de B5-09 existe dans B5-07.
+- **Les clés doivent être respectées**. Un `Compte_ID` de B5-05 existe dans B5-03. Un `employeeID` de B5-02 existe dans B5-01, sauf pour les comptes de service (vide) et les comptes historiques désactivés avant T3. Un `Change_ID` de B5-09 existe dans B5-07.
 - **Les faux positifs et défauts de qualité** doivent être générés en cohérence avec les cas décrits en sections 7 et 8. Pas de faux positifs « en trop ».
 - **Les interactions obligatoires** de la section 6.9 doivent être respectées (une anomalie source entraîne ses anomalies impliquées et les violations de règle de génération déclarées).
 - **Le silence**. Le générateur ne commente pas ce qu'il génère. Aucun fichier annexe ne liste les anomalies. Tout est dans le corrigé, scellé.
@@ -586,7 +594,7 @@ Le générateur est un programme Python. Il est livré sous la forme d'un fichie
 - Les versions des bibliothèques sont fixées dans `requirements.txt` (par exemple `faker==25.0.0`, `pandas==2.2.2`, `openpyxl==3.1.2`, `reportlab==4.2.0`). La reproductibilité n'est garantie qu'avec ces versions exactes, pas avec des versions « à jour ».
 - Le programme produit les CSV, les PDF, les DOC, le dossier `_vague2/` et le corrigé.
 - Une vérification automatique est intégrée : le programme recalcule les écarts à partir des données générées (par exemple, détecte les approbations manquantes, les délais dépassés, les cumuls de rôles) et vérifie que la liste des écarts reconstituée correspond à celle du corrigé. Toute divergence fait échouer la génération (exception levée).
-- Les interactions obligatoires de la section 6.9 sont prises en compte dans la vérification : par exemple, si AN-A08-02 est injectée, la vérification attend aussi AN-A07-03 pour le même changement. Si AN-A08-03 est injectée, la vérification n'échoue pas sur la règle « réalisateur ∈ IT Operations » (elle est déclarée intentionnelle). Si AN-A03-01 est injectée, la vérification attend les quatre attributs A03-a, A03-b, A03-c, A03-e pour ce départ.
+- Les interactions obligatoires de la section 6.9 sont prises en compte dans la vérification : par exemple, si AN-A08-02 est injectée, la vérification attend aussi AN-A07-03 pour le même changement. Si AN-A08-03 ou AN-A08-01 est injectée, la vérification n'échoue pas sur la règle « réalisateur ∈ IT Operations » (elle est déclarée intentionnelle). Si AN-A03-01 est injectée, la vérification attend les quatre attributs A03-a, A03-b, A03-c, A03-e pour ce départ. Si AN-A07-01 est injectée, la vérification attend aussi AN-A06-04. Si AN-A07-04 est injectée sur un changement normal, la vérification attend aussi AN-A06-04. Si AN-A05-03 est injectée, la vérification attend que le champ `Responsable` de B5-03 soit vide pour le même compte. La règle générale de la section 6.9 s'applique : une anomalie qui rend d'autres attributs du même contrôle non respectés ou non testables est comptée une seule fois avec tous les attributs touchés ; si elle touche un autre contrôle, les deux anomalies sont listées dans le corrigé.
 - Cette vérification automatique évite les anomalies involontaires (par exemple, une date de mot de passe au 1er avril qui violerait la règle des 180 jours sans avoir été déclarée).
 
 ### 12.3 Vérification après génération
