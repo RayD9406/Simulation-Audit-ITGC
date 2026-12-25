@@ -1,0 +1,3 @@
+﻿Revue_ID;Type_revue;Date_revue;Proprietaire;Perimetre;Nb_comptes_revus;Nb_ecarts;Date_correction;Statut
+REV-2026-Q2-01;Générale;2026-07-16;EMP-00001;Accès grand livre;93;3;2026-07-23;Complète
+REV-2026-Q2-02;Spécifique privilèges;2026-07-17;EMP-00001;Comptes à privilèges du grand livre;6;0;;Complète

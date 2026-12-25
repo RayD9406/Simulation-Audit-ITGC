@@ -1,0 +1,7 @@
+﻿Compte_ID;sAMAccountName;Matricule;Role_admin;Date_nomination;Date_fin;Justification;Approbateur;Responsable_nomme
+GL-00010;sylvie.morel;EMP-00056;GL_ADMIN;2026-03-26;;;EMP-00002;
+GL-00152;;;GL_ADMIN;2024-05-17;;Accès de secours en cas d'indisponibilité d'Active Directory;EMP-00002;EMP-00033
+GL-00237;alain.girard;EMP-00055;GL_ADMIN;2024-11-18;;Administration applicative principale du grand livre;EMP-00002;
+GL-00252;;;GL_TECH;2025-04-22;;;EMP-00001;EMP-00276
+GL-00294;maxime.durand;EMP-00062;GL_PARAM;2025-07-03;;Paramétrage des référentiels et du plan comptable du grand livre;EMP-00001;
+GL-00316;nadia.morand;EMP-00009;GL_ADMIN_READ;2025-09-04;;Consultation des paramètres pour le suivi des projets applicatifs;EMP-00001;

@@ -1,0 +1,101 @@
+﻿Compte_ID;sAMAccountName;Matricule;Libelle;Type_compte;Responsable;Profil;Date_creation;Date_desactivation;Date_derniere_connexion;Date_dernier_changement_mot_de_passe;Indicateur_compte_local
+GL-00010;sylvie.morel;EMP-00056;Sylvie Morel;Utilisateur (relié à AD);;PROF-05;2019-10-18;;2026-09-14 16:38;;Non
+GL-00012;arnaud.martin;EMP-00204;Arnaud Martin;Utilisateur (relié à AD);;PROF-02;2013-09-01;;2026-09-18 08:49;;Non
+GL-00013;christelle.page;EMP-00145;Christelle Page;Utilisateur (relié à AD);;PROF-03;2022-03-13;;2026-09-23 18:30;;Non
+GL-00017;elodie.romano;EMP-00186;Élodie Romano;Utilisateur (relié à AD);;PROF-03;2014-03-19;;2026-09-15 14:48;;Non
+GL-00020;ludivine.burri;EMP-00071;Ludivine Burri;Utilisateur (relié à AD);;PROF-02;2015-05-27;;2026-09-03 08:16;;Non
+GL-00025;etienne.thevenaz;EMP-00163;Étienne Thévenaz;Utilisateur (relié à AD);;PROF-02;2011-08-05;;2026-09-23 11:22;;Non
+GL-00046;joana.perrenoud;EMP-00037;Joana Perrenoud;Utilisateur (relié à AD);;PROF-01;2024-02-19;;2026-09-09 17:11;;Non
+GL-00047;thomas.page;EMP-00030;Thomas Page;Utilisateur (relié à AD);;PROF-01;2021-12-06;;2026-09-08 18:00;;Non
+GL-00055;laura.huber;EMP-00285;Laura Huber;Utilisateur (relié à AD);;PROF-02;2025-08-20;;2026-09-08 17:50;;Non
+GL-00056;patrick.chappuis;EMP-00213;Patrick Chappuis;Utilisateur (relié à AD);;PROF-07;2013-11-13;;2026-09-18 18:57;;Non
+GL-00066;caroline.piguet;EMP-00270;Caroline Piguet;Utilisateur (relié à AD);;PROF-01;2019-06-05;;2026-09-21 12:23;;Non
+GL-00075;etienne.forestier;EMP-00162;Étienne Forestier;Utilisateur (relié à AD);;PROF-02;2015-09-22;;2026-09-03 14:37;;Non
+GL-00083;joao.zufferey;EMP-00221;João Zufferey;Utilisateur (relié à AD);;PROF-01;2026-08-19;;2026-09-14 09:08;;Non
+GL-00087;lucas.pochon;EMP-00196;Lucas Pochon;Utilisateur (relié à AD);;PROF-01;2024-09-12;;2026-09-28 12:55;;Non
+GL-00088;svc_gl_cloture;;SVC_GL_CLOTURE;Compte de service (relié à AD);;PROF-09;2018-03-02;;2026-09-30 12:56;;Non
+GL-00094;virginie.bianchi;EMP-00136;Virginie Bianchi;Utilisateur (relié à AD);;PROF-02;2024-05-04;;2026-09-01 10:53;;Non
+GL-00097;chloe.forestier;EMP-00127;Chloé Forestier;Utilisateur (relié à AD);;PROF-02;2017-05-06;2026-07-23;2026-05-16 15:25;;Non
+GL-00106;maxime.rosset;EMP-00277;Maxime Rosset;Utilisateur (relié à AD);;PROF-02;2011-05-03;;2026-09-18 11:07;;Non
+GL-00119;mathieu.burri;EMP-00193;Mathieu Burri;Utilisateur (relié à AD);;PROF-03;2012-08-24;;2026-09-14 17:26;;Non
+GL-00130;arnaud.hofer;EMP-00227;Arnaud Hofer;Utilisateur (relié à AD);;PROF-01;2020-02-18;;2026-09-23 18:27;;Non
+GL-00142;luca.robert;EMP-00107;Luca Robert;Utilisateur (relié à AD);;PROF-06;2012-05-27;;2026-09-24 18:31;;Non
+GL-00145;svc_gl_report;;SVC_GL_REPORT;Compte de service (relié à AD);;PROF-03;2017-07-18;;2026-09-28 09:20;;Non
+GL-00146;fabrice.keller;EMP-00172;Fabrice Keller;Utilisateur (relié à AD);;PROF-01;2017-08-02;;2026-09-22 07:38;;Non
+GL-00152;;;GL_SECOURS;Technique local;EMP-00033;PROF-05;2018-11-03;;2026-09-29 14:28;2026-05-28;Oui
+GL-00166;gabriel.jeanneret;EMP-00199;Gabriel Jeanneret;Utilisateur (relié à AD);;PROF-02;2011-01-27;;2026-09-29 14:31;;Non
+GL-00168;fatima.pittet;EMP-00151;Fatima Pittet;Utilisateur (relié à AD);;PROF-01;2011-03-18;;2026-09-03 13:53;;Non
+GL-00173;david.jacot;EMP-00159;David Jacot;Utilisateur (relié à AD);;PROF-02;2017-12-10;;2026-09-07 10:45;;Non
+GL-00175;yannick.muller;EMP-00013;Yannick Muller;Utilisateur (relié à AD);;PROF-07;2024-09-05;;2026-09-01 14:03;;Non
+GL-00176;amandine.perrenoud;EMP-00253;Amandine Perrenoud;Utilisateur (relié à AD);;PROF-02;2025-04-18;2026-09-07;2026-09-02 15:02;;Non
+GL-00182;paul.favre;EMP-00007;Paul Favre;Utilisateur (relié à AD);;PROF-02;2012-05-24;;2026-09-25 10:38;;Non
+GL-00183;lucas.genoud;EMP-00175;Lucas Genoud;Utilisateur (relié à AD);;PROF-06;2021-01-16;;2026-09-21 17:20;;Non
+GL-00186;elena.maillard;EMP-00113;Elena Maillard;Utilisateur (relié à AD);;PROF-01;2011-03-07;2026-07-23;2026-05-06 15:28;;Non
+GL-00189;gael.dufour;EMP-00166;Gaël Dufour;Utilisateur (relié à AD);;PROF-02;2014-12-01;;2026-09-23 08:22;;Non
+GL-00200;svc_gl_recon;;SVC_GL_RECON;Compte de service (relié à AD);;PROF-06;2011-11-21;;2026-09-11 12:46;;Non
+GL-00201;camille.junod;EMP-00258;Camille Junod;Utilisateur (relié à AD);;PROF-02;2026-09-02;;2026-09-24 07:43;;Non
+GL-00202;etienne.dufour;EMP-00263;Étienne Dufour;Utilisateur (relié à AD);;PROF-03;2010-04-14;;2026-09-28 12:40;;Non
+GL-00204;pedro.henchoz;EMP-00122;Pedro Henchoz;Utilisateur (relié à AD);;PROF-02;2011-08-19;;2026-09-02 11:39;;Non
+GL-00205;celine.martin;EMP-00259;Céline Martin;Utilisateur (relié à AD);;PROF-01;2010-05-04;;2026-09-09 08:36;;Non
+GL-00212;zoe.thevenaz;EMP-00085;Zoé Thévenaz  ;Utilisateur (relié à AD);;PROF-03;2012-05-26;;2026-09-17 16:31;;Non
+GL-00213;;;GL_SUPPORT_LECT;Technique local;EMP-00125;PROF-01;2014-03-08;;2026-09-16 13:30;2026-05-15;Oui
+GL-00215;Ludivine.Perret;EMP-00036;Ludivine Perret;Utilisateur (relié à AD);;PROF-03;2017-04-07;;2026-09-18 18:26;;Non
+GL-00222;oceane.richard;EMP-00038;Océane Richard;Utilisateur (relié à AD);;PROF-02;2013-01-10;;2026-09-09 09:21;;Non
+GL-00227;svc_gl_archive;;SVC_GL_ARCHIVE;Compte de service (relié à AD);;PROF-01;2021-10-02;;2026-09-15 08:47;;Non
+GL-00228;svc_gl_paiements;;SVC_GL_PAIEMENTS;Compte de service (relié à AD);;PROF-09;2017-12-19;;2026-09-21 10:24;;Non
+GL-00235;philippe.ducret;EMP-00238;Philippe Ducret;Utilisateur (relié à AD);;PROF-01;2010-12-23;;2026-09-23 17:53;;Non
+GL-00237;alain.girard;EMP-00055;Alain Girard;Utilisateur (relié à AD);;PROF-05;2018-09-30;;2026-09-02 10:02;;Non
+GL-00239;luca.berger;EMP-00075;Luca Berger;Utilisateur (relié à AD);;PROF-06;2026-09-15;;2026-09-28 12:41;;Non
+GL-00243;marie.suter;EMP-00006;Marie Suter;Utilisateur (relié à AD);;PROF-02;2017-01-28;;2026-09-01 09:16;;Non
+GL-00245;julie.martin;EMP-00027;Julie Martin;Utilisateur (relié à AD);;PROF-02;2015-08-02;;2026-09-22 09:20;;Non
+GL-00248;gregoire.schneider;EMP-00121;Grégoire Schneider;Utilisateur (relié à AD);;PROF-01;2017-03-10;;2026-09-28 10:17;;Non
+GL-00249;michel.roch;EMP-00025;Michel Roch;Utilisateur (relié à AD);;PROF-01;2014-04-09;;2026-09-01 16:02;;Non
+GL-00252;;;GL_SYSADM;Technique local;EMP-00276;PROF-10;2021-11-02;;2026-09-28 16:10;2025-12-20;Oui
+GL-00253;bastien.fivaz;EMP-00298;Bastien Fivaz;Utilisateur (relié à AD);;PROF-02;2014-07-07;2026-07-23;2026-06-23 12:27;;Non
+GL-00256;svc_gl_interface;;SVC_GL_INTERFACE;Compte de service (relié à AD);;PROF-09;2011-06-28;;2026-09-15 07:45;;Non
+GL-00262;claire.favre;EMP-00001;Claire Favre;Utilisateur (relié à AD);;PROF-03;2019-02-04;;2026-09-08 17:38;;Non
+GL-00263;svc_gl_titres;;SVC_GL_TITRES;Compte de service (relié à AD);;PROF-09;2018-08-04;;2026-09-02 17:53;;Non
+GL-00267;florian.rodrigues;EMP-00133;Florian Rodrigues;Utilisateur (relié à AD);;PROF-02;2017-05-28;;2026-09-14 18:37;;Non
+GL-00277;pedro.dorsaz;EMP-00070;Pedro Dorsaz;Utilisateur (relié à AD);;PROF-02;2012-02-23;2026-08-31;2026-08-28 10:27;;Non
+GL-00280;mathieu.clerc;EMP-00034;Mathieu Clerc;Utilisateur (relié à AD);;PROF-07;2019-03-19;;2026-09-22 14:15;;Non
+GL-00294;maxime.durand;EMP-00062;Maxime Durand;Utilisateur (relié à AD);;PROF-08;2013-07-19;;2026-09-22 12:11;;Non
+GL-00303;oceane.decosterd;EMP-00283;Océane Décosterd;Utilisateur (relié à AD);;PROF-03;2015-08-05;;2026-09-23 08:10;;Non
+GL-00312;antoine.roulin;EMP-00181;Antoine Roulin;Utilisateur (relié à AD);;PROF-01;2012-03-04;;2026-09-09 12:40;;Non
+GL-00316;nadia.morand;EMP-00009;Nadia Morand;Utilisateur (relié à AD);;PROF-04;2017-05-29;;2026-09-30 09:12;;Non
+GL-00320;benoit.petrovic;EMP-00096;Benoît Petrovic;Utilisateur (relié à AD);;PROF-02;2016-01-25;;2026-09-17 14:18;;Non
+GL-00329;nina.ferreira;EMP-00169;Nina Ferreira;Utilisateur (relié à AD);;PROF-01;2026-08-05;;2026-09-02 07:34;;Non
+GL-00333;svc_gl_finma;;SVC_GL_FINMA;Compte de service (relié à AD);;PROF-03;2018-11-02;;2026-09-09 12:48;;Non
+GL-00337;virginie.forestier;EMP-00224;Virginie Forestier;Utilisateur (relié à AD);;PROF-03;2013-05-30;;2026-09-25 16:58;;Non
+GL-00339;nicolas.decosterd;EMP-00117;Nicolas Décosterd;Utilisateur (relié à AD);;PROF-03;2012-08-12;;2026-09-16 13:35;;Non
+GL-00343;frederic.decosterd;EMP-00087;Frédéric Décosterd;Utilisateur (relié à AD);;PROF-02;2018-11-26;;2026-09-01 13:26;;Non
+GL-00345;mathieu.pereira;EMP-00160;Mathieu Pereira;Utilisateur (relié à AD);;PROF-02;2018-12-03;2026-08-24;2026-08-18 09:50;;Non
+GL-00350;loic.chappuis;EMP-00066;Loïc Chappuis;Utilisateur (relié à AD);;PROF-06;2014-10-08;;2026-09-18 11:55;;Non
+GL-00352;nina.michel;EMP-00083;Nina Michel;Utilisateur (relié à AD);;PROF-02;2026-08-13;;2026-09-29 13:42;;Non
+GL-00358;fanny.ecoffey;EMP-00297;Fanny Ecoffey;Utilisateur (relié à AD);;PROF-01;2017-04-28;;2026-09-18 11:35;;Non
+GL-00360;svc_gl_bi;;SVC_GL_BI;Compte de service (relié à AD);;PROF-01;2019-05-26;;2026-09-24 12:00;;Non
+GL-00362;julie.schneider;EMP-00099;Julie Schneider;Utilisateur (relié à AD);;PROF-03;2024-09-12;;2026-09-11 10:28;;Non
+GL-00363;corinne.vuilleumier;EMP-00198;Corinne Vuilleumier;Utilisateur (relié à AD);;PROF-03;2026-08-06;;2026-09-28 13:09;;Non
+GL-00367;adrien.dufour;EMP-00032;Adrien Dufour;Utilisateur (relié à AD);;PROF-02;2016-03-24;;2026-09-01 11:39;;Non
+GL-00376;alice.silva;EMP-00016;Alice Silva;Utilisateur (relié à AD);;PROF-02;2022-10-04;2026-07-20;2026-07-20 12:49;;Non
+GL-00377;marco.ferrari;EMP-00189;Marco Ferrari;Utilisateur (relié à AD);;PROF-03;2017-11-04;;2026-09-03 13:39;;Non
+GL-00383;justine.nicolet;EMP-00280;Justine Nicolet;Utilisateur (relié à AD);;PROF-01;2019-06-18;;2026-09-09 16:31;;Non
+GL-00385;nathalie.gauthier;EMP-00132;Nathalie Gauthier;Utilisateur (relié à AD);;PROF-01;2019-08-21;;2026-09-03 08:25;;Non
+GL-00387;theo.clerc;EMP-00267;Théo Clerc;Utilisateur (relié à AD);;PROF-01;2023-07-13;;2026-09-04 13:59;;Non
+GL-00390;Fanny.Roulin;EMP-00269;Fanny Roulin;Utilisateur (relié à AD);;PROF-02;2026-09-08;;2026-09-28 07:16;;Non
+GL-00391;ludivine.robadey;EMP-00044;Ludivine Robadey;Utilisateur (relié à AD);;PROF-01;2015-08-05;;2026-09-23 12:34;;Non
+GL-00394;sandrine.joly;EMP-00155;Sandrine Joly;Utilisateur (relié à AD);;PROF-03;2024-01-25;;2026-09-01 13:18;;Non
+GL-00397;pedro.grosjean;EMP-00054;Pedro Grosjean;Utilisateur (relié à AD);;PROF-01;2012-11-29;;2026-09-22 18:37;;Non
+GL-00408;ludivine.ducret;EMP-00137;Ludivine Ducret;Utilisateur (relié à AD);;PROF-02;2017-12-30;;2026-09-29 11:38;;Non
+GL-00409;svc_gl_batch;;SVC_GL_BATCH;Compte de service (relié à AD);;PROF-09;2014-10-22;;2026-09-28 11:08;;Non
+GL-00410;nathalie.cottier;EMP-00173;Nathalie Cottier;Utilisateur (relié à AD);;PROF-03;2015-01-24;;2026-09-04 14:19;;Non
+GL-00411;zoe.bovet;EMP-00023;Zoé Bovet;Utilisateur (relié à AD);;PROF-02;2022-12-03;;2026-09-22 13:28;;Non
+GL-00416;loic.golay;EMP-00154;Loïc Golay;Utilisateur (relié à AD);;PROF-06;2025-06-23;;2026-09-29 09:06;;Non
+GL-00417;chloe.henchoz;EMP-00220;Chloé Henchoz;Utilisateur (relié à AD);;PROF-01;2025-02-21;;2026-09-03 10:17;;Non
+GL-00434;;;GL_BATCH_LOCAL;Technique local;EMP-00074;PROF-09;2019-12-25;;2026-09-16 11:03;2026-07-11;Oui
+GL-00436;amina.pasche;EMP-00018;Amina Pasche;Utilisateur (relié à AD);;PROF-06;2012-09-28;;2026-09-15 14:58;;Non
+GL-00437;;;GL_CTRL_LOCAL;Technique local;EMP-00082;PROF-06;2019-10-26;;2026-09-11 17:17;2026-07-05;Oui
+GL-00449;gael.vallotton;EMP-00200;Gaël Vallotton;Utilisateur (relié à AD);;PROF-01;2014-09-10;;2026-09-23 07:57;;Non
+GL-00453;theo.dubuis;EMP-00043;Théo Dubuis;Utilisateur (relié à AD);;PROF-02;2017-06-25;;2026-09-14 18:03;;Non
+GL-00462;melanie.haddad;EMP-00287;Mélanie Haddad;Utilisateur (relié à AD);;PROF-02;2012-12-16;;2026-09-21 11:21;;Non
+GL-00475;amina.perrenoud;EMP-00153;Amina Perrenoud;Utilisateur (relié à AD);;PROF-03;2021-07-07;2026-08-26;2026-08-26 10:49;;Non
+GL-00495;frederic.emery;EMP-00226;Frédéric Emery;Utilisateur (relié à AD);;PROF-02;2018-04-13;;2026-09-04 15:43;;Non

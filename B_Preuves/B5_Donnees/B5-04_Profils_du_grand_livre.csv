@@ -1,0 +1,11 @@
+﻿Profil_ID;Libelle;Description;Application;Niveau_acces;Comptes_associes
+PROF-01;GL_READ;Lecture seule des comptes et des états;Grand_Livre;Lecture;26
+PROF-02;GL_WRITE;Saisie et modification des écritures comptables;Grand_Livre;Écriture;33
+PROF-03;GL_REPORT;Production des rapports financiers et réglementaires;Grand_Livre;Écriture;18
+PROF-04;GL_ADMIN_READ;Administration en lecture (consultation des paramètres);Grand_Livre;Admin;1
+PROF-05;GL_ADMIN;Administration complète du grand livre;Grand_Livre;Admin;3
+PROF-06;GL_RECON;Rapprochements et contrôles de cohérence;Grand_Livre;Lecture;8
+PROF-07;GL_AUDIT;Accès lecture pour l'audit interne;Grand_Livre;Lecture;3
+PROF-08;GL_PARAM;Paramétrage des référentiels comptables;Grand_Livre;Écriture;1
+PROF-09;GL_BATCH;Comptes techniques de traitement par lots;Grand_Livre;Écriture;6
+PROF-10;GL_TECH;Comptes techniques d'administration système;Grand_Livre;Admin;1

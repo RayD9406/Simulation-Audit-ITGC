@@ -1,0 +1,258 @@
+﻿Matricule;Nom;Prenom;Date_entree;Date_sortie;Date_mutation;Ancien_poste;Nouveau_poste;Ancien_departement;Nouveau_departement;Type_contrat;Departement_actuel;Manager;Statut
+EMP-00029;Aubert;Arthur;2011-05-09;;;;;;;CDI;Conseil en placement;EMP-00239;Actif
+EMP-00229;Benali;Aline;2012-08-21;;;;;;;CDI;Opérations titres;EMP-00012;Actif
+EMP-00048;Benali;Karim;2016-07-18;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00075;Berger;Luca;2026-09-17;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00041;Bernard;Anaïs;2013-01-01;N/A;;;;;;CDI;Conseil en placement;EMP-00050;Actif
+EMP-00264;Bernard;Lea;2010-03-15;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00187;Bernard;Philippe;2022-07-01;;;;;;;CDI;Marketing;EMP-00235;Actif
+EMP-00156;Berset;Corinne;2014-06-16;;;;;;;CDI;Direction;EMP-00089;Actif
+EMP-00078;Bertrand;Yves;2020-06-16;;;;;;;CDI;IT Support;EMP-00002;Actif
+EMP-00084;Bianchi;Alice;2012-05-07;;;;;;;CDI;Conformité;EMP-00005;Actif
+EMP-00266;Bianchi;Jérôme;2019-12-25;;;;;;;CDI;Ressources humaines;EMP-00109;Actif
+EMP-00051;Bianchi;Laura;2010-09-01;2026-09-14;;;;;;CDI;Conseil en placement;EMP-00239;Sorti
+EMP-00136;Bianchi;Virginie;2024-05-10;;;;;;;CDI;Finance;EMP-00199;Actif
+EMP-00140;Bianchi;Étienne;2010-06-09;;;;;;;CDI;Ressources humaines;EMP-00089;Actif
+EMP-00028;Blanc;Amina;2020-10-27;;;;;;;CDI;Opérations titres;EMP-00012;Actif
+EMP-00214;Bonnet;Laura;2018-10-01;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00209;Bonnet;Élodie;2016-08-31;;;;;;;CDI;Conseil en placement;EMP-00050;Actif
+EMP-00003;Bonvin;Sophie;2015-08-05;;;;;;;CDI;IT Applications;EMP-00002;Actif
+EMP-00023;Bovet;Zoé;2022-12-06;;2026-07-10;Assistant comptable;Comptable général;Comptabilité;Finance;CDI;Finance;EMP-00186;Actif
+EMP-00012;Burri;Hugo;2016-07-04;;;;;;;CDI;Opérations titres;EMP-00089;Actif
+EMP-00071;Burri;Ludivine;2015-05-29;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00193;Burri;Mathieu;2012-08-27;;;;;;;CDI;Finance;EMP-00186;Actif
+EMP-00108;Burri;Nathalie;2018-07-25;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00294;Carvalho;Noémie;2025-08-28;;;;;;;CDI;Audit interne;EMP-00034;Actif
+EMP-00022;Carvalho;Romain;2017-07-27;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00290;Carvalho;Théo;2012-12-21;;;;;;;CDI;Opérations titres;EMP-00012;Actif
+EMP-00286;Chappuis;Delphine;2011-05-06;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00066;Chappuis;Loïc;2014-10-14;;;;;;;CDI;Finance;EMP-00186;Actif
+EMP-00213;Chappuis;Patrick;2013-11-14;;;;;;;CDI;Audit interne;EMP-00089;Actif
+EMP-00008;Chappuis;Yves;2017-06-05;;;;;;;CDI;IT Operations;EMP-00167;Actif
+EMP-00217;Cherbuin;Emma;2013-10-11;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00046;Cherbuin;Lucas;2011-09-27;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00243;Cherbuin;Sandrine;2012-10-23;;;;;;;CDI;Conformité;EMP-00005;Actif
+EMP-00017;Cherbuin;Véronique;2011-11-14;;;;;;;CDI;Marketing;EMP-00235;Actif
+EMP-00115;Chevalier;Ana;2025-01-03;;;;;;;CDI;Conseil en placement;EMP-00050;Actif
+EMP-00180;Chevalier;Justine;2023-02-07;;;;;;;CDI;Opérations titres;EMP-00012;Actif
+EMP-00031;Chevalier;Laura;2012-04-02;;;;;;;CDI;Juridique;EMP-00089;Actif
+EMP-00040;Clerc;Gilles;2014-12-10;;;;;;;CDI;Gestion de fortune;EMP-00089;Actif
+EMP-00034;Clerc;Mathieu;2019-03-21;;;;;;;CDI;Audit interne;EMP-00089;Actif
+EMP-00267;Clerc;Théo;2023-07-13;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00072;Cottier;Elena;2012-11-01;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00173;Cottier;Nathalie;2015-01-27;;;;;;;CDI;Finance;EMP-00199;Actif
+EMP-00063;Crettaz;Emma;2021-11-25;;;;;;;CDI;Conseil en placement;EMP-00143;Actif
+EMP-00114;Cuendet;Chiara;2021-12-08;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00134;Cuendet;Christophe;2013-07-10;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00128;Cuendet;Pauline;2024-06-18;;;;;;;CDI;Conseil en placement;EMP-00050;Actif
+EMP-00098;Cuendet;Valérie;2013-08-22;;;;;;;CDI;Conseil en placement;EMP-00143;Actif
+EMP-00296;Dang;Joana;2010-02-15;;;;;;;CDI;Marketing;EMP-00235;Actif
+EMP-00222;Dang;Sandrine;2012-05-11;;;;;;;CDI;Direction;EMP-00089;Actif
+EMP-00282;Dang;Vincent;2013-05-30;;;;;;;CDI;Marketing;EMP-00191;Actif
+EMP-00293;Dayer;Corinne;2025-08-13;;;;;;;CDI;Juridique;EMP-00089;Actif
+EMP-00233;Dayer;Émilie;2016-12-07;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00004;Delacroix;Anne;2011-05-31;;;;;;;CDI;Conformité;EMP-00005;Actif
+EMP-00178;Dorsaz;Isabelle;2025-06-03;;;;;;;CDI;Conseil en placement;EMP-00050;Actif
+EMP-00118;Dorsaz;Ludivine;2022-09-12;;;;;;;CDI;Conseil en placement;EMP-00143;Actif
+EMP-00070;Dorsaz;Pedro;2012-02-29;2026-08-31;;;;;;CDI;Comptabilité;EMP-00007;Sorti
+EMP-00205;Dubois;Benoît;2019-11-20;;;;;;;CDI;IT Operations;EMP-00167;Actif
+EMP-00279;Dubois;Stéphane;2010-11-11;;;;;;;CDI;Opérations titres;EMP-00089;Actif
+EMP-00043;Dubuis;Théo;2017-06-30;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00137;Ducret;Ludivine;2018-01-03;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00238;Ducret;Philippe;2010-12-28;;;;;;;CDI;Finance;EMP-00001;Actif
+EMP-00195;Ducret;Quentin;2016-03-09;;;;;;;CDI;Opérations titres;EMP-00012;Actif
+EMP-00032;Dufour;Adrien;2016-03-24;;;;;;;CDI;Finance;EMP-00238;Actif
+EMP-00152;Dufour;Florence;2025-07-03;;;;;;;CDI;Conseil en placement;EMP-00143;Actif
+EMP-00166;Dufour;Gaël;2014-12-01;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00263;Dufour;Étienne;2010-04-15;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00139;Durand;Alexandre;2012-06-19;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00062;Durand;Maxime;2013-07-23;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00087;Décosterd;Frédéric;2018-11-26;;;;;;;CDI;Finance;EMP-00238;Actif
+EMP-00117;Décosterd;Nicolas;2012-08-16;;;;;;;CDI;Finance;EMP-00199;Actif
+EMP-00283;Décosterd;Océane;2015-08-10;;;;;;;CDI;Finance;EMP-00199;Actif
+EMP-00297;Ecoffey;Fanny;2017-05-04;;2026-07-17;Comptable fournisseurs;Assistant financier;Comptabilité;Comptabilité;CDI;Comptabilité;EMP-00007;Actif
+EMP-00131;Ecoffey;Jérôme;2023-07-04;;;;;;;CDI;Marketing;EMP-00235;Actif
+EMP-00212;Ecoffey;Laura;2024-06-11;;;;;;;CDI;IT Operations;EMP-00167;Actif
+EMP-00194;Ecoffey;Loïc;2018-12-21;;;;;;;CDI;Conformité;EMP-00005;Actif
+EMP-00226;Emery;Frédéric;2018-04-13;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00208;Emery;Gaël;2010-08-20;;;;;;;CDI;Conformité;EMP-00005;Actif
+EMP-00001;Favre;Claire;2019-02-06;;;;;;;CDI;Comptabilité;EMP-00089;Actif
+EMP-00007;Favre;Paul;2012-05-24;;;;;;;CDI;Comptabilité;EMP-00001;Actif
+EMP-00171;Fellay;Fabrice;2010-07-28;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00251;Fellay;Océane;2018-11-02;;;;;;;CDI;Direction;EMP-00089;Actif
+EMP-00188;Fellay;Patricia;2011-05-13;;;;;;;CDI;Opérations titres;EMP-00279;Actif
+EMP-00069;Fellay;Samir;2018-11-07;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00189;Ferrari;Marco;2017-11-09;;2026-07-09;Assistant comptable;Analyste reporting financier;Finance;Finance;CDI;Finance;EMP-00186;Actif
+EMP-00095;Ferrari;Mathilde;2021-07-14;;;;;;;CDI;Marketing;EMP-00191;Actif
+EMP-00292;Ferreira;Monique;2012-05-01;;;;;;;CDI;Marketing;EMP-00235;Actif
+EMP-00169;Ferreira;Nina;2026-08-07;;;;;;;CDI;Finance;EMP-00199;Actif
+EMP-00202;Ferreira;Théo;2024-03-06;;;;;;;CDI;Juridique;EMP-00089;Actif
+EMP-00298;Fivaz;Bastien;2014-07-10;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00190;Fontaine;Frédéric;2020-07-22;;;;;;;CDI;Conseil en placement;EMP-00050;Actif
+EMP-00127;Forestier;Chloé;2017-05-08;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00185;Forestier;Margaux;2023-03-28;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00224;Forestier;Virginie;2013-06-05;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00162;Forestier;Étienne;2015-09-24;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00150;Gaillard;Laurent;2025-09-11;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00104;Gauthier;Matteo;2016-08-18;;;;;;;CDI;Conformité;EMP-00005;Actif
+EMP-00132;Gauthier;Nathalie;2019-08-21;;2026-08-06;Comptable fournisseurs;Assistant comptable;Comptabilité;Comptabilité;CDI;Comptabilité;EMP-00007;Actif
+EMP-00175;Genoud;Lucas;2021-01-18;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00135;Gilliard;Thomas;2020-03-17;;;;;;;CDI;Marketing;EMP-00076;Actif
+EMP-00055;Girard;Alain;2018-10-04;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00276;Golay;Gaël;2020-06-24;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00154;Golay;Loïc;2025-06-24;;;;;;;CDI;Finance;EMP-00186;Actif
+EMP-00147;Golay;Nathan;2019-11-22;;;;;;;CDI;Opérations titres;EMP-00012;Actif
+EMP-00097;Gonin;Inès;2019-02-12;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00157;Gonin;Patrick;2021-12-16;;;;;;;CDI;IT Support;EMP-00002;Actif
+EMP-00236;Grandjean;Alexandre;2015-11-17;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00039;Grandjean;Ludivine;2019-03-28;;;;;;;CDI;Conseil en placement;EMP-00143;Actif
+EMP-00143;Grandjean;Mathieu;2017-04-20;;;;;;;CDI;Conseil en placement;EMP-00089;Actif
+EMP-00073;Grosjean;Christophe;2021-04-13;;;;;;;CDI;Conseil en placement;EMP-00239;Actif
+EMP-00054;Grosjean;Pedro;2012-11-29;;;;;;;CDI;Finance;EMP-00238;Actif
+EMP-00088;Guex;Justine;2013-04-12;;;;;;;CDI;Marketing;EMP-00235;Actif
+EMP-00024;Guex;Élodie;2018-01-11;;;;;;;CDI;Marketing;EMP-00191;Actif
+EMP-00177;Guignard;Loïc;2020-09-29;;;;;;;CDI;Opérations titres;EMP-00012;Actif
+EMP-00287;Haddad;Mélanie;2012-12-18;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00220;Henchoz;Chloé;2025-02-26;;;;;;;CDI;Finance;EMP-00238;Actif
+EMP-00161;Henchoz;Julien;2010-08-05;;;;;;;CDI;Marketing;EMP-00235;Actif
+EMP-00122;Henchoz;Pedro;2011-08-23;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00227;Hofer;Arnaud;2020-02-21;;2026-08-04;Comptable;Assistant financier;Finance;Finance;CDI;Finance;EMP-00238;Actif
+EMP-00244;Hofer;Sandrine;2022-06-07;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00300;Hofer;Sébastien;2024-11-26;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00285;Huber;Laura;2025-08-22;;;;;;;CDI;Finance;EMP-00199;Actif
+EMP-00165;Humbert;Aurélie;2022-01-05;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00182;Humbert;Virginie;2015-03-23;;;;;;;CDI;Direction;EMP-00089;Actif
+EMP-00089;Jaccard;Elena;2023-04-04;;;;;;;CDI;Direction;EMP-00002;Actif
+EMP-00159;Jacot;David;2017-12-14;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00255;Jacot;Maxime;2022-07-21;;;;;;;CDI;Opérations titres;EMP-00279;Actif
+EMP-00206;Jaquet;Pascal;2013-07-03;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00199;Jeanneret;Gabriel;2011-01-28;;;;;;;CDI;Finance;EMP-00001;Actif
+EMP-00155;Joly;Sandrine;2024-01-25;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00176;Junod;Amina;2019-04-22;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00258;Junod;Camille;2026-09-03;;;;;;;CDI;Finance;EMP-00186;Actif
+EMP-00172;Keller;Fabrice;2017-08-02;;2026-09-09;Comptable général;Assistant financier;Finance;Comptabilité;CDI;Comptabilité;EMP-00007;Actif
+EMP-00201;Lachat;Luca;2014-10-28;;;;;;;CDI;Opérations titres;EMP-00012;Actif
+EMP-00080;Laurent;Florence;2024-07-18;;;;;;;CDI;Conseil en placement;EMP-00050;Actif
+EMP-00113;Maillard;Elena;2011-03-08;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00242;Maillard;Fanny;2013-03-05;;;;;;;CDI;Marketing;EMP-00191;Actif
+EMP-00245;Maillard;Nathalie;2025-08-15;;;;;;;Stage;IT Operations;EMP-00167;Actif
+EMP-00231;Maret;Maxime;2021-05-05;;;;;;;CDI;Opérations titres;EMP-00223;Actif
+EMP-00204;Martin;Arnaud;2013-09-03;;;;;;;CDI;Finance;EMP-00186;Actif
+EMP-00259;Martin;Céline;2010-05-10;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00027;Martin;Julie;2015-08-06;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00090;Martin;Mélanie;2013-09-19;;;;;;;CDI;IT Support;EMP-00002;Actif
+EMP-00149;Menoud;Quentin;2024-12-30;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00005;Mercier;Luc;2011-09-27;;;;;;;CDI;Conformité;EMP-00089;Actif
+EMP-00116;Metral;Karim;2015-10-07;;;;;;;CDI;Conseil en placement;EMP-00239;Actif
+EMP-00235;Meyer;Aline;2018-09-13;;;;;;;CDI;Marketing;EMP-00089;Actif
+EMP-00042;Meyer;Pauline;2014-10-20;;;;;;;CDI;Marketing;EMP-00076;Actif
+EMP-00049;Meylan;Émilie;2015-05-14;;;;;;;CDI;Conformité;EMP-00005;Actif
+EMP-00223;Michaud;Lucie;2016-11-23;;;;;;;CDI;Opérations titres;EMP-00089;Actif
+EMP-00265;Michaud;Patricia;2025-07-07;;;;;;;CDI;Juridique;EMP-00089;Actif
+EMP-00110;Michel;Julie;2019-10-22;;;;;;;CDI;Opérations titres;EMP-00223;Actif
+EMP-00083;Michel;Nina;2026-08-14;;;;;;;CDI;Finance;EMP-00238;Actif
+EMP-00248;Michel;Virginie;2025-07-31;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00262;Monnier;Monique;2011-04-25;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00009;Morand;Nadia;2017-06-01;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00056;Morel;Sylvie;2019-10-18;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00192;Mottet;Nathan;2022-05-05;;;;;;;CDI;Opérations titres;EMP-00223;Actif
+EMP-00203;Mottet;Pascal;2017-07-24;;;;;;;CDD;Ressources humaines;EMP-00109;Actif
+EMP-00013;Muller;Yannick;2024-09-10;;;;;;;CDI;Audit interne;EMP-00089;Actif
+EMP-00092;Nicolet;Joana;2025-06-18;;;;;;;CDD;IT Operations;EMP-00167;Actif
+EMP-00280;Nicolet;Justine;2019-06-24;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00091;Nicolet;Mathieu;2017-06-27;;;;;;;CDI;Ressources humaines;EMP-00140;Actif
+EMP-00026;Novak;Florence;2014-02-25;;;;;;;CDI;Gestion de fortune;EMP-00089;Actif
+EMP-00145;Page;Christelle;2022-03-15;;;;;;;CDI;Finance;EMP-00186;Actif
+EMP-00030;Page;Thomas;2021-12-07;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00082;Pahud;Cédric;2017-04-19;;;;;;;CDI;IT Operations;EMP-00167;Actif
+EMP-00093;Pahud;Emma;2020-10-19;;;;;;;CDI;Conseil en placement;EMP-00239;Actif
+EMP-00018;Pasche;Amina;2012-09-28;;2026-08-06;Comptable général;Chargé de rapprochements;Comptabilité;Finance;CDI;Finance;EMP-00186;Actif
+EMP-00160;Pereira;Mathieu;2018-12-05;2026-08-21;;;;;;CDI;Finance;EMP-00199;Sorti
+EMP-00239;Pereira;Nina;2021-02-19;;;;;;;CDI;Conseil en placement;EMP-00089;Actif
+EMP-00253;Perrenoud;Amandine;2025-04-23;2026-09-07;;;;;;CDI;Comptabilité;EMP-00006;Sorti
+EMP-00153;Perrenoud;Amina;2021-07-12;2026-08-26;;;;;;CDI;Finance;EMP-00199;Sorti
+EMP-00197;Perrenoud;Elena;2018-11-16;;;;;;;CDI;Opérations titres;EMP-00012;Actif
+EMP-00037;Perrenoud;Joana;2024-02-21;;2026-07-20;Comptable général;Assistant financier;Comptabilité;Finance;CDI;Finance;EMP-00238;Actif
+EMP-00077;Perrenoud;Loïc;2023-01-24;;;;;;;CDI;Opérations titres;EMP-00223;Actif
+EMP-00076;Perrenoud;Ludivine;2015-02-27;;;;;;;CDI;Marketing;EMP-00089;Actif
+EMP-00036;Perret;Ludivine;2017-04-12;;2026-07-20;Comptable fournisseurs;Chargé de reporting réglementaire;Finance;Comptabilité;CDI;Comptabilité;EMP-00007;Actif
+EMP-00167;Perrin;Thomas;2015-10-19;;;;;;;CDI;IT Operations;EMP-00002;Actif
+EMP-00096;Petrovic;Benoît;2016-01-28;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00234;Petrovic;Fabrice;2012-07-06;;;;;;;CDI;Marketing;EMP-00191;Actif
+EMP-00191;Petrovic;Frédéric;2023-04-24;;;;;;;CDI;Marketing;EMP-00089;Actif
+EMP-00270;Piguet;Caroline;2019-06-10;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00081;Piguet;Chiara;2024-03-08;;;;;;;CDI;Conseil en placement;EMP-00050;Actif
+EMP-00284;Piguet;Patricia;2016-02-22;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00151;Pittet;Fatima;2011-03-21;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00045;Pittet;Inès;2022-06-20;2026-08-13;;;;;;CDI;Conseil en placement;EMP-00050;Sorti
+EMP-00033;Pittet;Stéphane;2019-05-30;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00196;Pochon;Lucas;2024-09-13;;2026-08-13;Chargé de rapprochements;Assistant financier;Comptabilité;Finance;CDI;Finance;EMP-00199;Actif
+EMP-00109;Rey;Christophe;2015-06-12;;;;;;;CDI;Ressources humaines;EMP-00089;Actif
+EMP-00074;Rey;Margaux;2024-09-17;;;;;;;CDI;IT Operations;EMP-00167;Actif
+EMP-00144;Rey;Matteo;2015-06-19;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00219;Rey;Maxime;2013-11-18;;;;;;;CDI;Conseil en placement;EMP-00239;Actif
+EMP-00237;Rey;Michel;2010-12-21;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00158;Reymond;Sarah;2012-05-29;;;;;;;CDD;Conformité;EMP-00005;Actif
+EMP-00038;Richard;Océane;2013-01-14;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00225;Rime;Arnaud;2023-01-25;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00254;Rime;Nathalie;2023-05-29;;;;;;;CDI;Gestion de fortune;EMP-00089;Actif
+EMP-00044;Robadey;Ludivine;2015-08-06;;;;;;;CDI;Finance;EMP-00186;Actif
+EMP-00107;Robert;Luca;2012-06-01;;2026-07-27;Assistant comptable;Contrôleur des rapprochements;Finance;Finance;CDI;Finance;EMP-00238;Actif
+EMP-00129;Robert;Nicolas;2024-01-23;;;;;;;CDI;Marketing;EMP-00076;Actif
+EMP-00025;Roch;Michel;2014-04-14;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00060;Roch;Monique;2022-03-02;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00047;Roch;Philippe;2019-11-19;;;;;;;CDI;IT Support;EMP-00002;Actif
+EMP-00141;Roch;Sandrine;2024-03-06;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00002;Rochat;Marc;2015-05-26;;;;;;;CDI;Direction;EMP-00089;Actif
+EMP-00057;Rochat;Miguel;2025-10-01;;;;;;;CDI;Direction;EMP-00089;Actif
+EMP-00133;Rodrigues;Florian;2017-05-30;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00271;Romano;Mehdi;2017-06-16;;;;;;;CDI;IT Support;EMP-00002;Actif
+EMP-00148;Romano;Pauline;2022-02-15;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00186;Romano;Élodie;2014-03-20;;;;;;;CDI;Finance;EMP-00001;Actif
+EMP-00261;Rosset;Margaux;2022-12-02;;;;;;;CDI;IT Operations;EMP-00167;Actif
+EMP-00277;Rosset;Maxime;2011-05-04;;;;;;;CDI;Finance;EMP-00238;Actif
+EMP-00102;Rosset;Mélanie;2017-04-26;;;;;;;CDI;Conseil en placement;EMP-00239;Actif
+EMP-00228;Rosset;Stéphane;2024-11-19;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00125;Rosset;Valérie;2012-05-04;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00257;Rossi;Nicolas;2020-11-06;;;;;;;CDI;IT Operations;EMP-00167;Actif
+EMP-00021;Rossi;Quentin;2024-07-04;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00181;Roulin;Antoine;2012-03-07;;;;;;;CDI;Comptabilité;EMP-00007;Actif
+EMP-00216;Roulin;Arthur;2012-02-24;;;;;;;CDI;Opérations titres;EMP-00279;Actif
+EMP-00269;Roulin;Fanny;2026-09-11;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00011;Roulin;Louis;2012-05-09;;;;;;;CDI;Marketing;EMP-00076;Actif
+EMP-00120;Roulin;Marco;2014-04-11;;;;;;;CDI;Ressources humaines;EMP-00089;Actif
+EMP-00179;Roulin;Sarah;2012-01-19;;;;;;;CDI;IT Operations;EMP-00167;Actif
+EMP-00183;Santos;Fanny;2010-02-10;;;;;;;CDI;Marketing;EMP-00235;Actif
+EMP-00079;Santos;Florian;2010-07-20;;;;;;;CDI;Opérations titres;EMP-00279;Actif
+EMP-00164;Santos;Patrick;2025-05-26;;;;;;;CDI;Conformité;EMP-00005;Actif
+EMP-00100;Schmid;Aurélie;2021-04-23;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00240;Schmid;Manon;2022-06-17;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00068;Schneider;Ana;2020-07-07;;;;;;;Stage;Juridique;EMP-00089;Actif
+EMP-00121;Schneider;Grégoire;2017-03-16;;;;;;;CDI;Finance;EMP-00186;Actif
+EMP-00099;Schneider;Julie;2024-09-17;;;;;;;CDI;Finance;EMP-00199;Actif
+EMP-00288;Sciboz;Mélanie;2024-06-13;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00016;Silva;Alice;2022-10-07;2026-07-20;;;;;;CDI;Finance;EMP-00199;Sorti
+EMP-00274;Silva;Arthur;2011-08-30;;;;;;;CDI;Marketing;EMP-00076;Actif
+EMP-00174;Silva;Karim;2020-05-12;N/A;;;;;;CDD;Juridique;EMP-00089;Actif
+EMP-00249;Silva;Margaux;2015-09-23;;;;;;;CDI;Conseil en placement;EMP-00143;Actif
+EMP-00256;Simon;Céline;2021-09-06;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00124;Simon;Thomas;2021-06-03;;;;;;;CDI;Gestion de fortune;EMP-00254;Actif
+EMP-00006;Suter;Marie;2017-02-03;;;;;;;CDI;Comptabilité;EMP-00001;Actif
+EMP-00010;Thévenaz;Mehdi;2012-04-12;;;;;;;CDI;Opérations titres;EMP-00279;Actif
+EMP-00112;Thévenaz;Romain;2018-11-14;;;;;;;Stage;IT Applications;EMP-00003;Actif
+EMP-00085;Thévenaz;Zoé;2012-05-30;;2026-08-25;Comptable;Chargé de reporting réglementaire;Comptabilité;Finance;CDI;Finance;EMP-00186;Actif
+EMP-00163;Thévenaz;Étienne;2011-08-08;;;;;;;CDI;Finance;EMP-00238;Actif
+EMP-00105;Vallotton;Arthur;2025-09-22;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00200;Vallotton;Gaël;2014-09-12;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00207;Vallotton;Nina;2025-02-03;;;;;;;CDI;IT Operations;EMP-00167;Actif
+EMP-00295;Vallotton;Olivier;2022-05-27;;;;;;;CDI;Conseil en placement;EMP-00050;Actif
+EMP-00035;Vallotton;Élodie;2020-02-10;;;;;;;CDI;Marketing;EMP-00076;Actif
+EMP-00260;Vaucher;Florian;2018-11-06;;;;;;;CDI;Marketing;EMP-00191;Actif
+EMP-00050;Vaucher;Mehdi;2021-11-08;;;;;;;CDI;Conseil en placement;EMP-00089;Actif
+EMP-00218;Volery;Gaël;2023-01-30;;;;;;;CDI;Opérations titres;EMP-00223;Actif
+EMP-00299;Volery;Philippe;2024-07-15;;;;;;;CDI;Gestion de fortune;EMP-00040;Actif
+EMP-00198;Vuilleumier;Corinne;2026-08-06;;;;;;;CDI;Comptabilité;EMP-00006;Actif
+EMP-00101;Vuilleumier;Étienne;2025-02-18;;;;;;;CDI;Gestion de fortune;EMP-00026;Actif
+EMP-00291;Weber;Ana;2021-09-03;;;;;;;CDI;IT Applications;EMP-00003;Actif
+EMP-00020;Weber;Florence;2010-04-14;;;;;;;CDI;Conformité;EMP-00005;Actif
+EMP-00221;Zufferey;João;2026-08-20;;;;;;;CDI;Comptabilité;EMP-00006;Actif
