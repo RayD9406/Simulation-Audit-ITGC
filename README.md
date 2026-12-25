@@ -42,9 +42,9 @@ Trois éléments sont scellés dès la génération. Chacun a son empreinte SHA-
 
 | Élément | Empreinte SHA-256 | Ouverture |
 |---|---|---|
-| `Corrige.xlsx` | à publier juste après la génération | à l'étape E3 |
-| `generate.py` | à publier juste après la génération | à l'étape E3 |
-| `_vague2/` (archive) | à publier juste après la génération | à l'étape B2, après le tirage des échantillons |
+| `Corrige.xlsx` | `8799a11d6a1d63639950b000d95f4dd5dd79293df2aed6fa013471e6a590c8e6` | à l'étape E3 |
+| `generate.py` | `5fc10157e8e0c9104665c02b45b4028dca4169f7aebcf58322acc9cf04311a77` | à l'étape E3 |
+| `_vague2/` (archive `_vague2.zip`) | `9a1ac4e4828e7e600637236e6e3956ab73c2a5b74436b0605da6cea7da59156d` | à l'étape B2, après le tirage des échantillons |
 
 Les trois empreintes sont publiées en même temps, juste après la génération et avant que quoi que ce soit soit ouvert, y compris les données de `B5_Donnees/`. Cette publication permet de vérifier que ces trois éléments n'ont pas été modifiés depuis.
 
@@ -74,8 +74,8 @@ Le détail est dans `00_Admin/00-2_Declaration_IA.md` (à venir). Le journal des
 - [x] README provisoire
 - [x] A_Planification — A1 Contexte, A2 Plan de mission, A3 RCM, A4 Programme et échantillonnage
 - [x] B_Preuves — B1 Demandes de preuves, B3 Dictionnaire des données, B4 Spécification de génération
-- [ ] B_Preuves — B5 Génération des données
-- [ ] Scellement — empreintes publiées juste après la génération
+- [x] B_Preuves — B5 Génération des données
+- [x] Scellement — empreintes publiées juste après la génération
 - [ ] B_Preuves — B2 Registre des preuves
 - [ ] C_Tests
 - [ ] D_Constats
